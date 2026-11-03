@@ -18,7 +18,7 @@ InSync lo hace Daniel Benito, un desarrollador independiente en España. Está e
 ## Precio
 
 - Gratis: el calendario compartido, los turnos de los dos, la compra, las tareas, los widgets de hoy y de la semana, un calendario externo, y un viaje, una nota y una lista.
-- InSync Pro: 2,99 € al mes o 24,99 € al año (el anual, con un mes de prueba gratis). Lo paga una persona y lo tiene todo el grupo. Añade los widgets del mes, de cuatro semanas y de la compra, diez estilos para pintar los turnos, hasta 6 personas en el grupo, 5 calendarios externos, 100 viajes, 500 notas y listas, y 500 MB para adjuntos.
+- InSync Pro: 2,99 € al mes o 24,99 € al año (el anual, con un mes de prueba gratis). Lo paga una persona y lo tiene todo el grupo. Añade los widgets del mes, de cuatro semanas y de la compra, diez estilos para pintar los turnos, 5 calendarios externos, 100 viajes, 500 notas y listas, y 500 MB para adjuntos.
 
 ## Privacidad
 
