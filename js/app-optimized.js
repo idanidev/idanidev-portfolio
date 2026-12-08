@@ -210,3 +210,10 @@ class Interactions {
 document.addEventListener('DOMContentLoaded', () => {
     new Portfolio();
 });
+
+// Paneles plegables de InSync (<details class="is-fold" open>): en el móvil empiezan cerrados para que
+// la página no sea eterna; en escritorio se quedan abiertos. Sin JavaScript, todo se ve abierto.
+// El script va con defer, así que el HTML ya está leído cuando esto se ejecuta.
+if (window.matchMedia('(max-width: 768px)').matches) {
+    document.querySelectorAll('details.is-fold[open]').forEach(d => d.removeAttribute('open'));
+}
