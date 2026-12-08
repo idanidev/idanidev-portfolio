@@ -9,7 +9,8 @@ Portfolio de full-stack e iOS, y webs de mis apps. Publicado en **https://dvni.d
 | `/` | Portfolio (`index.html`, `css/`, `js/`, `images/`) |
 | `/en/` | Portfolio en inglés, generado desde `index.html` (ver más abajo) |
 | `/cv/` | CV en español e inglés (`/cv/en/`), con los PDF para descargar |
-| `/all1fit/` | Web de All1Fit |
+| `/all1fit/` | Web de All1Fit, con su política de privacidad (`/all1fit/privacidad.html`) |
+| `/clarity/`, `/iturn/` | Soporte y política de privacidad de Clarity e iTurn (`soporte.html`, `privacidad.html`) |
 | `/insync/` | Web de InSync, en español e inglés (`/insync/en/`), con guías, privacidad y soporte |
 | `/focvs/` | Web de FOCVS, en español e inglés (`/focvs/en/`) |
 | `/rentalmngr/` | Web de RentalMngr, con privacidad y soporte |

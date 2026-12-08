@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad · Clarity</title>
+<meta name="description" content="Política de privacidad de Clarity, control de gastos para iPhone.">
+<!-- Sin indexar: página de referencia enlazada desde la ficha de la App Store. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/images/clarity-icon.webp">
+<link rel="apple-touch-icon" href="/images/clarity-icon.webp">
+<style>
+  :root {
+    --tinta: #16191c; --tinta-2: #4a5157; --fondo: #ffffff;
+    --linea: #e3e6e8; --acento: #5b3fc4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --tinta: #e8eced; --tinta-2: #a9b3b6; --fondo: #14181a; --linea: #2a3134; --acento: #b39dff; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--fondo); color: var(--tinta);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.5rem 6rem; }
+  .marca { display: flex; align-items: center; gap: .75rem; margin-bottom: 1.5rem; color: var(--tinta-2); text-decoration: none; font-weight: 600; }
+  .marca img { width: 40px; height: 40px; border-radius: 10px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 1.5rem; letter-spacing: -.02em; }
+  h2 {
+    font-size: 1.15rem; margin: 2.75rem 0 .75rem; padding-top: 1.25rem;
+    border-top: 1px solid var(--linea); letter-spacing: -.01em;
+  }
+  p, li { color: var(--tinta-2); }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+  li { margin-bottom: .4rem; }
+  strong { color: var(--tinta); font-weight: 600; }
+  a { color: var(--acento); }
+  a:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+  footer {
+    margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--linea);
+    font-size: .85rem; color: var(--tinta-2); display: flex; flex-wrap: wrap; gap: .5rem 1.25rem;
+  }
+</style>
+</head>
+<body>
+<main>
+<a class="marca" href="/clarity/soporte.html"><img src="/images/clarity-icon.webp" width="40" height="40" alt="">Clarity</a>
+<h1>Política de Privacidad de Clarity</h1>
+<p><strong>Última actualización:</strong> 8 de diciembre de 2026</p>
+<p>Clarity es una app para llevar tus gastos personales. Esta política explica qué datos guarda, para qué y qué control tienes sobre ellos.</p>
+<p>Responsable del tratamiento: Daniel Benito Díaz, desarrollador de Clarity. Contacto: <strong><a href="mailto:idanideveloper@gmail.com">idanideveloper@gmail.com</a></strong>.</p>
+
+<h2>Qué datos guardamos</h2>
+<p><strong>Tu cuenta</strong></p>
+<ul>
+  <li>Correo electrónico y nombre. Puedes entrar con correo y contraseña, con Apple o con Google; la contraseña la gestiona Firebase Authentication y nunca la vemos.</li>
+</ul>
+<p><strong>Tus finanzas</strong></p>
+<ul>
+  <li>Gastos: importe, concepto, categoría y subcategoría, fecha, método de pago, notas, si es deducible, recurrente o compartido y con quién.</li>
+  <li>Categorías, presupuestos mensuales, metas de ahorro, gastos recurrentes y copias de seguridad.</li>
+</ul>
+<p>Se guardan en la nube (Firebase Firestore) asociados a tu cuenta, de forma que solo tu cuenta puede leerlos y escribirlos, y además en tu iPhone para que la app funcione rápido y sin conexión. El widget lee un resumen desde el propio iPhone.</p>
+
+<h2>Gastos por voz</h2>
+<p>Si usas la entrada por voz, Clarity pide acceso al micrófono y al reconocimiento de voz de Apple. El reconocimiento se hace en el iPhone cuando es posible y, si no, en los servidores de Apple, según su política de privacidad. Clarity solo usa el texto reconocido para rellenar el gasto y no sube grabaciones a sus servidores.</p>
+
+<h2>Bloqueo con Face ID</h2>
+<p>Si lo activas, la app se bloquea con Face ID. La comprobación la hace el sistema de Apple: Clarity nunca recibe tus datos biométricos.</p>
+
+<h2>Asistente de IA</h2>
+<p>Las funciones de inteligencia artificial (el asesor y la sugerencia de categorías) envían a un proveedor de IA los datos necesarios para responderte:</p>
+<ul>
+  <li>Para el asesor: tus ingresos, el total gastado, el desglose por categorías, los gastos del mes, la tendencia de los últimos tres meses y tus metas de ahorro.</li>
+  <li>Para sugerir una categoría: la descripción del gasto.</li>
+</ul>
+<p>Los proveedores son <strong>Google (Gemini)</strong> y <strong>Groq</strong>; si uno no responde, se usa el otro. No se envían tu nombre ni tu correo. Si configuras tu propia clave de API en los ajustes, las peticiones van con tu cuenta de ese proveedor, y la clave se guarda cifrada en el llavero (Keychain) del iPhone.</p>
+
+<h2>Estadísticas de uso</h2>
+<p>Clarity usa <strong>Google Analytics para Firebase</strong> para saber qué partes de la app se usan (pantallas vistas, uso de funciones y datos agregados como cuántos gastos se registran). Firebase recoge para ello un identificador de instalación, datos del dispositivo y una ubicación aproximada a partir de la IP. No se usan para publicidad.</p>
+<p>Puedes desactivarlas en <em>Ajustes → No contar este dispositivo</em>.</p>
+
+<h2>Compras</h2>
+<p>Clarity Pro se compra a través de Apple, como suscripción mensual o anual o con un pago único. El cobro lo hace Apple: <strong>no recibimos tu método de pago</strong> ni tus datos bancarios.</p>
+
+<h2>Diagnósticos</h2>
+<p>La app recoge en el iPhone informes de rendimiento y errores de Apple (MetricKit). Solo salen del dispositivo si tú decides enviarlos en un correo de soporte.</p>
+
+<h2>Lo que NO hacemos</h2>
+<ul>
+  <li>No mostramos publicidad.</li>
+  <li>No hacemos seguimiento entre apps ni sitios web de terceros.</li>
+  <li>No vendemos ni cedemos tus datos.</li>
+  <li>No pedimos tu ubicación, tus contactos ni acceso a tus fotos.</li>
+</ul>
+
+<h2>Para qué usamos los datos</h2>
+<p>Para que la app funcione (guardar y sincronizar tus gastos, mostrarte gráficas y presupuestos y responderte en el asistente si lo usas) y, en el caso de las estadísticas, para mejorarla. La base legal es la ejecución del servicio que pides al usar la app y, para las estadísticas, nuestro interés legítimo en mejorarla, al que puedes oponerte desde los ajustes.</p>
+
+<h2>Con quién se comparten</h2>
+<p>Solo con proveedores que actúan por nuestra cuenta:</p>
+<ul>
+  <li><strong>Google (Firebase)</strong>: inicio de sesión, base de datos y estadísticas de uso.</li>
+  <li><strong>Google (Gemini) y Groq</strong>: solo cuando usas las funciones de IA.</li>
+  <li><strong>Apple</strong>: reconocimiento de voz, inicio de sesión con Apple y cobro de Clarity Pro.</li>
+  <li><strong>Google</strong>: solo si eliges iniciar sesión con Google.</li>
+</ul>
+<p>Google y Groq pueden tratar datos fuera del Espacio Económico Europeo. En ese caso lo hacen con las garantías que exige el RGPD, como las cláusulas contractuales tipo de la Comisión Europea.</p>
+
+<h2>Eliminar tu cuenta</h2>
+<p>Desde <em>Ajustes → Eliminar cuenta</em>. Se borran todos tus gastos, categorías, presupuestos, metas y copias de la nube, los datos guardados en el iPhone y tu cuenta de acceso. <strong>Es inmediato e irreversible.</strong></p>
+
+<h2>Tus derechos</h2>
+<p>Tienes derecho a acceder a tus datos, rectificarlos, suprimirlos, limitar u oponerte a su tratamiento y solicitar su portabilidad. Para ejercerlos, escribe a <strong><a href="mailto:idanideveloper@gmail.com">idanideveloper@gmail.com</a></strong>.</p>
+<p>Si consideras que tratamos tus datos indebidamente, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
+
+<h2>Menores</h2>
+<p>Clarity no está dirigida a menores de 14 años y no recogemos sus datos de forma consciente.</p>
+
+<h2>Cambios en esta política</h2>
+<p>Si modificamos esta política, actualizaremos la fecha del encabezado. Si el cambio es relevante, lo avisaremos dentro de la app.</p>
+
+<h2>Contacto</h2>
+<p><strong><a href="mailto:idanideveloper@gmail.com">idanideveloper@gmail.com</a></strong></p>
+
+<footer><a href="/clarity/soporte.html">Soporte</a><a href="/clarity/privacidad.html">Privacidad</a><a href="/">dvni.dev</a></footer>
+</main>
+</body>
+</html>

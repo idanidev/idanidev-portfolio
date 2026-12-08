@@ -10,8 +10,8 @@ Web: https://dvni.dev/ · GitHub: https://github.com/idanidev · LinkedIn: https
 - [All1Fit](https://dvni.dev/all1fit/): app de fitness para CrossFit y entrenamiento híbrido: marcas (RM) con historial y porcentajes, entrenamientos, temporizador Tabata con Live Activities, HealthKit y app para Apple Watch. [App Store](https://apps.apple.com/es/app/all1fit-wod-rm-y-tabata/id6757203320).
 - [FOCVS](https://dvni.dev/focvs/): bloqueo de apps que frena las que te roban el tiempo con una pausa de respiración y tus Recordatorios pendientes. Sin cuenta, sin servidor y sin rastreo.
 - [RentalMngr](https://dvni.dev/rentalmngr/): gestión de alquileres por habitaciones: inquilinos, cobros, gastos y contratos en PDF, en iPhone, iPad y Mac.
-- [Clarity](https://apps.apple.com/us/app/clarity-control-de-gastos/id6762994393): control de gastos personales para iPhone.
-- [iTurn](https://apps.apple.com/us/app/iturn/id6766271007): importa el calendario laboral desde un PDF al iPhone.
+- [Clarity](https://apps.apple.com/us/app/clarity-control-de-gastos/id6762994393): control de gastos personales para iPhone, con entrada por voz y asistente de IA. [Soporte](https://dvni.dev/clarity/soporte.html).
+- [iTurn](https://apps.apple.com/us/app/iturn/id6766271007): importa el calendario laboral desde un PDF al iPhone; sin cuentas ni servidores. [Soporte](https://dvni.dev/iturn/soporte.html).
 
 ## Experiencia
 
