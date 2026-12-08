@@ -26,15 +26,17 @@ class Navigation {
     init() {
         if (!this.nav) return;
 
-        // Smooth scroll for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        // Smooth scroll for navigation links (el salto al contenido se deja nativo para que mueva el foco)
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        document.querySelectorAll('a[href^="#"]:not(.skip-link)').forEach(anchor => {
             anchor.addEventListener('click', (e) => {
-                e.preventDefault();
-                const target = document.querySelector(anchor.getAttribute('href'));
+                const id = anchor.getAttribute('href');
+                const target = id.length > 1 && document.querySelector(id);
+                if (!target) return;
 
-                if (target) {
-                    window.scrollTo({ top: target.offsetTop - 80, behavior: 'smooth' });
-                }
+                e.preventDefault();
+                window.scrollTo({ top: target.offsetTop - 80, behavior: reduceMotion ? 'auto' : 'smooth' });
+                history.replaceState(null, '', id);
             });
         });
 
@@ -85,7 +87,10 @@ class Navigation {
         if (activeId !== this.currentActiveId) {
             this.currentActiveId = activeId;
             this.navLinks.forEach(link => {
-                link.style.color = link.getAttribute('href') === `#${activeId}` ? 'var(--accent-cyan)' : '';
+                const active = link.getAttribute('href') === `#${activeId}`;
+                link.style.color = active ? 'var(--accent-cyan)' : '';
+                if (active) link.setAttribute('aria-current', 'location');
+                else link.removeAttribute('aria-current');
             });
         }
     }
@@ -105,6 +110,8 @@ class Interactions {
      * Subtle button effects
      */
     initButtonEffects() {
+        if (typeof window.anime !== 'function') return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
         const buttons = document.querySelectorAll('.btn');
 
         buttons.forEach(btn => {
@@ -164,6 +171,8 @@ class Interactions {
      * Card hover effects
      */
     initCardHovers() {
+        if (typeof window.anime !== 'function') return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
         // Stats on click
         document.querySelectorAll('.stat-number').forEach(stat => {
             stat.style.cursor = 'pointer';
@@ -199,8 +208,5 @@ class Interactions {
 
 // Initialize application
 document.addEventListener('DOMContentLoaded', () => {
-    const portfolio = new Portfolio();
-
-    console.log('%c✨ Portfolio Cargado', 'color: #00f5d4; font-size: 16px; font-weight: bold;');
-    console.log('%cDesarrollado por Daniel Benito Díaz', 'color: #9b5de5; font-size: 12px;');
+    new Portfolio();
 });

@@ -38,8 +38,8 @@ class HeroEffects {
 
                 lineDiv.innerHTML = wordSpans;
             } else {
-                // Regular text
-                const words = line.split(' ');
+                // Regular text (sin los saltos y sangrías del HTML, que se volvían &nbsp; y empujaban la línea)
+                const words = line.trim().split(/\s+/).filter(Boolean);
                 const wordSpans = words.map((word, i) => {
                     return `<span class="word-wrapper" style="display: inline-block; overflow: hidden;">
                         <span class="word" style="display: inline-block; opacity: 0; transform: translateY(100%);">${word}</span>
@@ -56,7 +56,12 @@ class HeroEffects {
         const words = heroH1.querySelectorAll('.word');
 
         anime.timeline({
-            easing: 'easeOutExpo'
+            easing: 'easeOutExpo',
+            // Al terminar, las cajas dejan de recortar: si no, el brillo del nombre se corta en rectángulos
+            complete: () => {
+                heroH1.querySelectorAll('.word-wrapper').forEach(w => { w.style.overflow = 'visible'; });
+                heroH1.querySelectorAll(':scope > div').forEach(d => { d.style.overflow = 'visible'; });
+            }
         })
         .add({
             targets: words,
@@ -76,8 +81,10 @@ class HeroEffects {
         // Add continuous subtle animation to gradient text
         this.addGradientAnimation();
 
-        // Add particles effect
-        this.addParticlesEffect();
+        // Partículas solo en escritorio: en móvil el CSS las oculta y animarlas gastaría batería
+        if (window.matchMedia('(min-width: 769px)').matches) {
+            this.addParticlesEffect();
+        }
     }
 
     /**
@@ -160,8 +167,13 @@ class HeroEffects {
             easing: 'easeOutQuad',
             complete: () => {
                 particle.remove();
-                // Create new particle
-                setTimeout(() => this.createParticle(container, index), Math.random() * 2000);
+                // Nueva partícula; con la pestaña oculta se espera a que vuelva a verse
+                const respawn = () => this.createParticle(container, index);
+                if (document.hidden) {
+                    document.addEventListener('visibilitychange', respawn, { once: true });
+                } else {
+                    setTimeout(respawn, Math.random() * 2000);
+                }
             }
         });
     }
@@ -169,5 +181,7 @@ class HeroEffects {
 
 // Initialize on DOM load
 document.addEventListener('DOMContentLoaded', () => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (typeof window.anime !== 'function') return;
     new HeroEffects();
 });

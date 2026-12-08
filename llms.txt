@@ -1,0 +1,26 @@
+# Daniel Benito Díaz (idanidev)
+
+> Desarrollador full-stack en España con 5 años de experiencia en Angular y Spring Boot (migraciones a gran escala, librerías reutilizables, microservicios) y desarrollador iOS nativo (Swift, SwiftUI) con apps propias en el App Store. Trabaja con desarrollo asistido por IA y automatización con Python.
+
+Web: https://dvni.dev/ · GitHub: https://github.com/idanidev · LinkedIn: https://www.linkedin.com/in/iDanielBenito · Contacto: idanibenito2@gmail.com
+
+## Apps
+
+- [InSync](https://dvni.dev/insync/): calendario de turnos para iPhone, solo o en pareja. Cada uno mete su cuadrante y los dos ven quién trabaja, quién libra y qué días libran juntos. Gratis en la App Store, con plan Pro opcional. Tiene su propio resumen en [llms.txt](https://dvni.dev/insync/llms.txt).
+- [All1Fit](https://apps.apple.com/es/app/all1fit-wod-rm-y-tabata/id6757203320): app de fitness para CrossFit y entrenamiento híbrido: marcas (RM), temporizador Tabata con Live Activities, HealthKit y app para Apple Watch.
+- [FOCVS](https://dvni.dev/focvs/): bloqueo de apps que frena las que te roban el tiempo con una pausa de respiración y tus Recordatorios pendientes. Sin cuenta, sin servidor y sin rastreo.
+- [RentalMngr](https://dvni.dev/rentalmngr/): gestión de alquileres por habitaciones: inquilinos, cobros, gastos y contratos en PDF, en iPhone, iPad y Mac.
+- Clarity: control de gastos personales para iPhone.
+- iTurn: importa el calendario laboral desde un PDF al iPhone.
+
+## Experiencia
+
+- Naviera Armas (2023 - hoy): Full Stack Developer. Migración de Angular 9 a 16 con librerías propias y microservicios en Spring Boot.
+- Minsait (2022 - 2023): Full Stack Developer con Angular, PrimeNG, Spring Boot y Oracle.
+- NTT Data (2021 - 2022): Salesforce Developer (Vlocity, OmniStudio).
+- Octopus Technologies (2021): Python Developer (Odoo).
+
+## Formación
+
+- Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (iFP Grupo Planeta, 2019 - 2021).
+- Claude Code in Action, Anthropic (2026).

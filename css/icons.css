@@ -1,10 +1,15 @@
-/* ========== LUCIDE ICONS STYLES ========== */
+/* ========== ICONOS (sprite SVG de Lucide incrustado en index.html) ========== */
 
-/* Icon colors and transitions */
-[data-lucide] {
-    color: currentColor;
+.icon {
+    display: inline-block;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
     stroke-width: 2;
-    transition: all var(--transition-base);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vertical-align: middle;
+    transition: transform var(--transition-base), stroke var(--transition-base);
 }
 
 /* Skill icons */
@@ -54,16 +59,4 @@
 
 .project-link:hover svg {
     transform: scale(1.1);
-}
-
-/* GitHub icon (fill instead of stroke) */
-[data-lucide="github"] {
-    fill: currentColor;
-    stroke: none;
-}
-
-/* LinkedIn icon (fill instead of stroke) */
-[data-lucide="linkedin"] {
-    fill: currentColor;
-    stroke: none;
 }

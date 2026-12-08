@@ -1,12 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<!-- Mapa de la web principal. InSync tiene el suyo en /insync/sitemap.xml (los dos van en robots.txt). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
-        <loc>https://idanidev.github.io/idanidev-portfolio/</loc>
+        <loc>https://dvni.dev/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>https://idanidev.github.io/idanidev-portfolio/privacy-policy.html</loc>
+        <loc>https://dvni.dev/focvs/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="es" href="https://dvni.dev/focvs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://dvni.dev/focvs/en/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://dvni.dev/focvs/"/>
+    </url>
+    <url>
+        <loc>https://dvni.dev/focvs/en/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.6</priority>
+        <xhtml:link rel="alternate" hreflang="es" href="https://dvni.dev/focvs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://dvni.dev/focvs/en/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://dvni.dev/focvs/"/>
+    </url>
+    <url>
+        <loc>https://dvni.dev/focvs/privacidad.html</loc>
+        <lastmod>2026-12-01</lastmod>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://dvni.dev/focvs/en/privacy.html</loc>
+        <lastmod>2026-12-01</lastmod>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://dvni.dev/rentalmngr/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://dvni.dev/privacy-policy.html</loc>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>

@@ -1061,3 +1061,31 @@ section {
         text-align: center;
     }
 }
+
+/* ========== WORDMARK VISUAL (apps sin captura) ========== */
+.project-card .project-visual.wordmark-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    background:
+        radial-gradient(circle at 50% 45%, rgba(143, 201, 191, 0.16) 0%, transparent 60%),
+        #0e1116;
+}
+
+.wordmark {
+    position: relative;
+    z-index: 1;
+    font-family: var(--font-main);
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    font-weight: 300;
+    letter-spacing: 0.45em;
+    margin-right: -0.45em; /* compensa el espaciado tras la última letra */
+    color: #ecebe6;
+    transition: letter-spacing var(--transition-slow), color var(--transition-slow);
+}
+
+.project-card:hover .wordmark {
+    letter-spacing: 0.55em;
+    color: #8fc9bf;
+}

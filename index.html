@@ -3,87 +3,130 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Daniel Benito Díaz | Full Stack &amp; iOS Developer</title>
     <meta name="description"
-        content="Daniel Benito Diaz - Desarrollador full-stack con 5 años de experiencia en Angular y Spring Boot. Apps iOS propias en el App Store. Desarrollo asistido por IA y automatización.">
-    <meta name="keywords"
-        content="Full Stack Developer, iOS Developer, Apple Developer, Swift, SwiftUI, Angular, Spring Boot, Python, Portfolio">
-    <meta name="author" content="Daniel Benito Diaz">
-    <link rel="canonical" href="https://idanidev.github.io/idanidev-portfolio/">
-    <meta name="theme-color" content="#0a0a15">
-    <meta name="robots" content="index, follow">
+        content="Daniel Benito Díaz, desarrollador full-stack (Angular, Spring Boot) con 5 años de experiencia y apps iOS propias en el App Store: All1Fit, InSync, Clarity e iTurn.">
+    <meta name="author" content="Daniel Benito Díaz">
+    <link rel="canonical" href="https://dvni.dev/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0a0e1a">
+    <meta name="color-scheme" content="dark">
+    <meta name="format-detection" content="telephone=no">
 
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Daniel Benito Diaz | Full Stack & Apple Developer">
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="dvni.dev">
+    <meta property="og:title" content="Daniel Benito Díaz | Full Stack &amp; iOS Developer">
     <meta property="og:description"
-        content="Full Stack & Apple Developer especializado en iOS, Angular, Spring Boot y Python. 3 apps publicadas en el App Store.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://idanidev.github.io/idanidev-portfolio/">
-    <meta property="og:image" content="https://idanidev.github.io/idanidev-portfolio/images/og-cover.jpg">
+        content="Full-stack con Angular y Spring Boot, y apps iOS nativas en el App Store: All1Fit, InSync, Clarity e iTurn.">
+    <meta property="og:url" content="https://dvni.dev/">
+    <meta property="og:image" content="https://dvni.dev/images/og-cover.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Daniel Benito Díaz, Full Stack &amp; iOS Developer">
     <meta property="og:locale" content="es_ES">
+    <meta property="profile:first_name" content="Daniel">
+    <meta property="profile:last_name" content="Benito Díaz">
+    <meta property="profile:username" content="idanidev">
 
-    <!-- Twitter Card -->
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Daniel Benito Diaz | Full Stack & Apple Developer">
+    <meta name="twitter:title" content="Daniel Benito Díaz | Full Stack &amp; iOS Developer">
     <meta name="twitter:description"
-        content="Full Stack & Apple Developer especializado en iOS, Angular, Spring Boot y Python.">
-    <meta name="twitter:image" content="https://idanidev.github.io/idanidev-portfolio/images/og-cover.jpg">
+        content="Full-stack con Angular y Spring Boot, y apps iOS nativas en el App Store.">
+    <meta name="twitter:image" content="https://dvni.dev/images/og-cover.jpg">
 
-    <title>Daniel Benito Diaz | Full Stack & Apple Developer</title>
+    <!-- Iconos -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
-    <link rel="manifest" href="site.webmanifest">
+    <!-- Fuentes propias: sin peticiones a Google Fonts -->
+    <link rel="preload" href="/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/images/idanidev-avatar.webp" as="image" type="image/webp">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://unpkg.com" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
-        rel="stylesheet">
-
-    <!-- Structured Data -->
+    <!-- Datos estructurados -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Daniel Benito Díaz",
-        "url": "https://idanidev.github.io/idanidev-portfolio/",
-        "image": "https://idanidev.github.io/idanidev-portfolio/images/idanidev-avatar.jpg",
-        "jobTitle": "Full Stack Developer & Apple Developer",
-        "worksFor": {
-            "@type": "Organization",
-            "name": "Grupo Armas Trasmediterránea"
-        },
-        "sameAs": [
-            "https://github.com/idanidev",
-            "https://linkedin.com/in/iDanielBenito"
-        ],
-        "knowsAbout": ["Swift", "SwiftUI", "Angular", "Spring Boot", "Python", "TypeScript", "iOS Development"]
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://dvni.dev/#web",
+                "url": "https://dvni.dev/",
+                "name": "dvni.dev",
+                "inLanguage": "es",
+                "publisher": { "@id": "https://dvni.dev/#daniel" }
+            },
+            {
+                "@type": "ProfilePage",
+                "@id": "https://dvni.dev/#perfil",
+                "url": "https://dvni.dev/",
+                "name": "Daniel Benito Díaz | Full Stack & iOS Developer",
+                "isPartOf": { "@id": "https://dvni.dev/#web" },
+                "mainEntity": { "@id": "https://dvni.dev/#daniel" },
+                "inLanguage": "es"
+            },
+            {
+                "@type": "Person",
+                "@id": "https://dvni.dev/#daniel",
+                "name": "Daniel Benito Díaz",
+                "alternateName": "idanidev",
+                "url": "https://dvni.dev/",
+                "image": "https://dvni.dev/images/idanidev-avatar.jpg",
+                "jobTitle": "Full Stack Developer & iOS Developer",
+                "worksFor": { "@type": "Organization", "name": "Grupo Armas Trasmediterránea" },
+                "alumniOf": { "@type": "EducationalOrganization", "name": "iFP Grupo Planeta" },
+                "knowsLanguage": ["es", "en"],
+                "sameAs": [
+                    "https://github.com/idanidev",
+                    "https://www.linkedin.com/in/iDanielBenito"
+                ],
+                "knowsAbout": ["Swift", "SwiftUI", "iOS Development", "Angular", "TypeScript", "Spring Boot", "Java", "Python", "Supabase"]
+            }
+        ]
     }
     </script>
 
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="css/variables.css">
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/components.css">
-    <link rel="stylesheet" href="css/sections.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/icons.css">
-    <link rel="stylesheet" href="css/hero-effects.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/mobile-fix.css">
+    <!-- Estilos -->
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/variables.css">
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/components.css">
+    <link rel="stylesheet" href="/css/sections.css">
+    <link rel="stylesheet" href="/css/animations.css">
+    <link rel="stylesheet" href="/css/icons.css">
+    <link rel="stylesheet" href="/css/hero-effects.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    <link rel="stylesheet" href="/css/mobile-fix.css">
 
+    <!-- Scripts (defer: no bloquean el pintado) -->
+    <script src="/js/vendor/anime.min.js" defer></script>
+    <script src="/js/animations-optimized.js" defer></script>
+    <script src="/js/hero-effects.js" defer></script>
+    <script src="/js/mobile-menu.js" defer></script>
+    <script src="/js/scroll-to-top.js" defer></script>
+    <script src="/js/app-optimized.js" defer></script>
 </head>
 
 <body>
     <!-- Reusable SVG Icons -->
-    <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+        <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol>
+        <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" /><path d="M12 19V5" /></symbol>
+        <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9" /></symbol>
+        <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5v14a9 3 0 0 0 18 0V5" /><path d="M3 12a9 3 0 0 0 18 0" /></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></symbol>
+        <symbol id="i-external-link" viewBox="0 0 24 24"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></symbol>
+        <symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol>
+        <symbol id="i-layout-dashboard" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1" /><rect width="7" height="5" x="14" y="3" rx="1" /><rect width="7" height="9" x="14" y="12" rx="1" /><rect width="7" height="5" x="3" y="16" rx="1" /></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol>
+        <symbol id="i-server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2" /><rect width="20" height="8" x="2" y="14" rx="2" ry="2" /><line x1="6" x2="6.01" y1="6" y2="6" /><line x1="6" x2="6.01" y1="18" y2="18" /></symbol>
+        <symbol id="i-smartphone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /><path d="M12 18h.01" /></symbol>
+        <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></symbol>
+        <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol>
         <symbol id="icon-github" viewBox="0 0 24 24">
             <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
         </symbol>
@@ -102,10 +145,13 @@
     <!-- Scroll Progress Bar -->
     <div class="scroll-progress" id="scrollProgress"></div>
 
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
     <!-- Navigation -->
-    <nav>
-        <div class="logo">&lt; iDaniDev /&gt;</div>
-        <ul class="nav-links">
+    <header>
+    <nav aria-label="Principal">
+        <a class="logo" href="/" aria-label="dvni.dev, inicio">&lt; iDaniDev /&gt;</a>
+        <ul class="nav-links" id="nav-links">
             <li><a href="#about">Sobre mí</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Proyectos</a></li>
@@ -114,12 +160,15 @@
             <li><a href="#contact">Contacto</a></li>
         </ul>
     </nav>
+    </header>
+
+    <main id="contenido">
 
     <!-- Hero Section -->
     <section class="hero" id="about">
         <div class="hero-wrapper">
             <div class="hero-avatar" id="hero-avatar">
-                <img loading="eager" decoding="async" fetchpriority="high" src="images/idanidev-avatar.jpg" alt="iDaniDev Logo" class="hero-avatar-img">
+                <img fetchpriority="high" decoding="async" src="/images/idanidev-avatar.webp" width="280" height="280" alt="Logotipo de iDaniDev" class="hero-avatar-img">
             </div>
             <div class="hero-content">
                 <div class="hero-tag">
@@ -139,11 +188,11 @@
                 <div class="hero-cta">
                     <a href="#projects" class="btn btn-primary magnetic">
                         <span>Ver Proyectos</span>
-                        <i data-lucide="arrow-right" style="width: 20px; height: 20px;"></i>
+                        <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg>
                     </a>
                     <a href="#contact" class="btn btn-secondary magnetic">
                         <span>Contactar</span>
-                        <i data-lucide="mail" style="width: 18px; height: 18px;"></i>
+                        <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>
                     </a>
                 </div>
                 <div class="stats-bar">
@@ -160,7 +209,7 @@
                         <div class="stat-label">Empresas</div>
                     </div>
                     <div class="stat">
-                        <div class="stat-number">3</div>
+                        <div class="stat-number">4</div>
                         <div class="stat-label">Apps en App Store</div>
                     </div>
                 </div>
@@ -184,7 +233,7 @@
         <div class="skills-grid">
             <div class="skill-card" data-accent="cyan">
                 <div class="skill-icon">
-                    <i data-lucide="smartphone" style="width: 32px; height: 32px;"></i>
+                    <svg class="icon" width="32" height="32" aria-hidden="true" focusable="false"><use href="#i-smartphone"/></svg>
                 </div>
                 <h3>iOS / Apple Developer</h3>
                 <p>Apps nativas para el ecosistema Apple con publicación en App Store y Apple Watch.</p>
@@ -199,7 +248,7 @@
             </div>
             <div class="skill-card" data-accent="blue">
                 <div class="skill-icon">
-                    <i data-lucide="layout-dashboard" style="width: 32px; height: 32px;"></i>
+                    <svg class="icon" width="32" height="32" aria-hidden="true" focusable="false"><use href="#i-layout-dashboard"/></svg>
                 </div>
                 <h3>Frontend</h3>
                 <p>Interfaces modernas, responsivas y con animaciones fluidas que mejoran la experiencia de usuario.</p>
@@ -212,7 +261,7 @@
             </div>
             <div class="skill-card" data-accent="orange">
                 <div class="skill-icon">
-                    <i data-lucide="server" style="width: 32px; height: 32px;"></i>
+                    <svg class="icon" width="32" height="32" aria-hidden="true" focusable="false"><use href="#i-server"/></svg>
                 </div>
                 <h3>Backend</h3>
                 <p>APIs robustas y microservicios escalables con las mejores prácticas de la industria.</p>
@@ -225,7 +274,7 @@
             </div>
             <div class="skill-card" data-accent="cyan">
                 <div class="skill-icon">
-                    <i data-lucide="database" style="width: 32px; height: 32px;"></i>
+                    <svg class="icon" width="32" height="32" aria-hidden="true" focusable="false"><use href="#i-database"/></svg>
                 </div>
                 <h3>Bases de Datos</h3>
                 <p>Diseño y optimización de esquemas para aplicaciones de alto rendimiento.</p>
@@ -238,7 +287,7 @@
             </div>
             <div class="skill-card" data-accent="blue">
                 <div class="skill-icon">
-                    <i data-lucide="cloud" style="width: 32px; height: 32px;"></i>
+                    <svg class="icon" width="32" height="32" aria-hidden="true" focusable="false"><use href="#i-cloud"/></svg>
                 </div>
                 <h3>Otros</h3>
                 <p>Plataformas y herramientas complementarias del stack profesional.</p>
@@ -252,7 +301,7 @@
             </div>
             <div class="skill-card" data-accent="orange">
                 <div class="skill-icon">
-                    <i data-lucide="sparkles" style="width: 32px; height: 32px;"></i>
+                    <svg class="icon" width="32" height="32" aria-hidden="true" focusable="false"><use href="#i-sparkles"/></svg>
                 </div>
                 <h3>IA & Automatización</h3>
                 <p>Desarrollo asistido por IA, prompt engineering y automatización de procesos con Python.</p>
@@ -279,11 +328,11 @@
             <div class="project-visual" style="background: #0a0a0a;">
                 <div class="phone-frame">
                     <div class="phone-dynamic-island"></div>
-                    <img loading="lazy" decoding="async" src="images/all1fit-screenshot.jpg" alt="All1Fit App Screenshot" class="phone-screen-img">
+                    <img loading="lazy" decoding="async" src="/images/all1fit-screenshot.webp" width="415" height="900" alt="Pantalla de All1Fit en un iPhone" class="phone-screen-img">
                 </div>
-                <img loading="lazy" decoding="async" src="images/all1fit-logo.jpg" alt="All1Fit Icon" class="floating-icon" style="border-radius: 14px; filter: invert(1); mix-blend-mode: screen;">
+                <img loading="lazy" decoding="async" src="/images/all1fit-logo.webp" width="56" height="56" alt="" class="floating-icon" style="border-radius: 14px; filter: invert(1); mix-blend-mode: screen;">
                 <div class="project-badge badge-appstore">
-                    <i data-lucide="download" style="width: 12px; height: 12px;"></i>
+                    <svg class="icon" width="12" height="12" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
                     App Store
                 </div>
                 <div class="featured-label">PROYECTO DESTACADO</div>
@@ -305,7 +354,7 @@
                 <div class="project-links">
                     <a href="https://apps.apple.com/es/app/all1fit-wod-rm-y-tabata/id6757203320" target="_blank"
                         rel="noopener noreferrer" class="project-link">
-                        <i data-lucide="download" style="width: 18px; height: 18px;"></i>
+                        <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
                         App Store
                     </a>
                     <a href="https://github.com/idanidev/All1Fit_iOS" target="_blank" rel="noopener noreferrer"
@@ -323,11 +372,11 @@
                 <div class="project-visual" style="background: #0a0e1a;">
                     <div class="phone-frame">
                         <div class="phone-dynamic-island"></div>
-                        <img loading="lazy" decoding="async" src="images/clarity-screenshot.jpg" alt="Clarity App Screenshot" class="phone-screen-img">
+                        <img loading="lazy" decoding="async" src="/images/clarity-screenshot.webp" width="414" height="900" alt="Pantalla de Clarity en un iPhone" class="phone-screen-img">
                     </div>
-                    <img loading="lazy" decoding="async" src="images/clarity-icon.png" alt="Clarity Icon" class="floating-icon">
+                    <img loading="lazy" decoding="async" src="/images/clarity-icon.webp" width="56" height="56" alt="" class="floating-icon">
                     <div class="project-badge badge-appstore">
-                        <i data-lucide="download" style="width: 12px; height: 12px;"></i>
+                        <svg class="icon" width="12" height="12" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
                         App Store
                     </div>
                 </div>
@@ -357,11 +406,11 @@
                 <div class="project-visual" style="background: #f5f5f7;">
                     <div class="phone-frame" style="background: #2c2c2e;">
                         <div class="phone-dynamic-island"></div>
-                        <img loading="lazy" decoding="async" src="images/iturn-screenshot.jpg" alt="iTurn App Screenshot" class="phone-screen-img">
+                        <img loading="lazy" decoding="async" src="/images/iturn-screenshot.webp" width="414" height="900" alt="Pantalla de iTurn en un iPhone" class="phone-screen-img">
                     </div>
-                    <img loading="lazy" decoding="async" src="images/iturn-icon.png" alt="iTurn Icon" class="floating-icon">
+                    <img loading="lazy" decoding="async" src="/images/iturn-icon.webp" width="56" height="56" alt="" class="floating-icon">
                     <div class="project-badge badge-appstore">
-                        <i data-lucide="download" style="width: 12px; height: 12px;"></i>
+                        <svg class="icon" width="12" height="12" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
                         App Store
                     </div>
                 </div>
@@ -388,7 +437,7 @@
             <!-- RepoMind -->
             <div class="project-card">
                 <div class="project-visual app-icon-visual">
-                    <img loading="lazy" decoding="async" src="images/repomind-icon.png" alt="RepoMind App Icon" class="app-icon-img">
+                    <img loading="lazy" decoding="async" src="/images/repomind-icon.webp" width="130" height="130" alt="Icono de RepoMind" class="app-icon-img">
                     <div class="project-badge badge-new">Nuevo</div>
                 </div>
                 <div class="project-info">
@@ -415,7 +464,7 @@
             <!-- RentalMngr-iOS -->
             <div class="project-card">
                 <div class="project-visual app-icon-visual">
-                    <img loading="lazy" decoding="async" src="images/rentalmngr-icon.png" alt="RentalMngr App Icon" class="app-icon-img">
+                    <img loading="lazy" decoding="async" src="/images/rentalmngr-icon.webp" width="130" height="130" alt="Icono de RentalMngr" class="app-icon-img">
                     <div class="project-badge badge-new">Nuevo</div>
                 </div>
                 <div class="project-info">
@@ -440,6 +489,10 @@
                             <svg width="18" height="18" fill="currentColor"><use href="#icon-github"/></svg>
                             Web
                         </a>
+                        <a href="/rentalmngr/" class="project-link">
+                            <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-external-link"/></svg>
+                            Página de la app
+                        </a>
                     </div>
                 </div>
             </div>
@@ -455,7 +508,7 @@
                             <div class="browser-url">gallinasbrahma.com</div>
                         </div>
                         <div class="browser-content">
-                            <img loading="lazy" decoding="async" src="images/brahma-screenshot.jpg" alt="Brahma Sant Pere Pescador Website">
+                            <img loading="lazy" decoding="async" src="/images/brahma-screenshot.webp" width="900" height="633" alt="Portada de la web de Brahma Sant Pere Pescador">
                         </div>
                     </div>
                     <div class="project-badge badge-new">Nuevo</div>
@@ -474,7 +527,7 @@
                     <div class="project-links">
                         <a href="https://www.gallinasbrahma.com" target="_blank" rel="noopener noreferrer"
                             class="project-link">
-                            <i data-lucide="external-link" style="width: 18px; height: 18px;"></i>
+                            <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-external-link"/></svg>
                             Ver web
                         </a>
                     </div>
@@ -483,57 +536,73 @@
 
             <!-- InSync -->
             <div class="project-card">
-                <div class="project-visual">
-                    <div class="phone-mockup">
-                        <div class="phone-notch"></div>
-                        <div class="phone-screen" style="background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);">
-                            <div class="screen-header-bar">
-                                <span class="screen-title">InSync</span>
-                                <span class="screen-icon-small">
-                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
-                                        stroke="currentColor" stroke-width="3">
-                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-                                        <line x1="16" y1="2" x2="16" y2="6"></line>
-                                        <line x1="8" y1="2" x2="8" y2="6"></line>
-                                        <line x1="3" y1="10" x2="21" y2="10"></line>
-                                    </svg>
-                                </span>
-                            </div>
-                            <div class="screen-card-mini">
-                                <div class="screen-check done"></div>
-                                <div class="screen-line" style="width: 60%; flex: none;"></div>
-                            </div>
-                            <div class="screen-card-mini">
-                                <div class="screen-check done"></div>
-                                <div class="screen-line" style="width: 50%; flex: none;"></div>
-                            </div>
-                            <div class="screen-card-mini">
-                                <div class="screen-check"></div>
-                                <div class="screen-line" style="width: 70%; flex: none;"></div>
-                            </div>
-                        </div>
+                <div class="project-visual" style="background: #0d1517;">
+                    <div class="phone-frame">
+                        <div class="phone-dynamic-island"></div>
+                        <img loading="lazy" decoding="async" src="/insync/img/mes-es.webp" width="600" height="1300" alt="Mes de turnos de una pareja en InSync" class="phone-screen-img">
                     </div>
-                    <div class="project-badge badge-new">Nuevo</div>
+                    <img loading="lazy" decoding="async" src="/insync/icono.png" width="56" height="56" alt="" class="floating-icon">
+                    <div class="project-badge badge-appstore">
+                        <svg class="icon" width="12" height="12" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+                        App Store
+                    </div>
                 </div>
                 <div class="project-info">
-                    <div class="project-type">App Multiplataforma</div>
+                    <div class="project-type">iOS App - Publicada en App Store</div>
                     <h3>InSync</h3>
-                    <p>App de sincronización de calendarios para iOS y Android. Comparte horarios con tu pareja, amigos o compañeros. Backend con Supabase y widgets nativos en ambas plataformas.</p>
+                    <p>Calendario de turnos para iPhone, solo o en pareja: cada uno mete su cuadrante una vez y los dos
+                        veis quién trabaja, quién libra y qué días libráis juntos. Calendario compartido en tiempo real,
+                        widgets, atajos de Siri y modo sin conexión.</p>
                     <div class="project-tech">
                         <span>Swift</span>
-                        <span>Kotlin</span>
                         <span>SwiftUI</span>
                         <span>Supabase</span>
-                        <span>Widgets</span>
+                        <span>WidgetKit</span>
+                        <span>StoreKit</span>
                     </div>
                     <div class="project-links">
+                        <a href="https://apps.apple.com/app/id6798864347" target="_blank" rel="noopener noreferrer"
+                            class="project-link">
+                            <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+                            App Store
+                        </a>
+                        <a href="/insync/" class="project-link">
+                            <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-external-link"/></svg>
+                            Web
+                        </a>
                         <a href="https://github.com/idanidev/InSync" target="_blank" rel="noopener noreferrer"
                             class="project-link">
                             <svg width="18" height="18" fill="currentColor"><use href="#icon-github"/></svg>
                             Ver código
                         </a>
-                        <a href="insync/privacidad.html" class="project-link">Privacidad</a>
-                        <a href="insync/soporte.html" class="project-link">Soporte</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FOCVS -->
+            <div class="project-card">
+                <div class="project-visual wordmark-visual">
+                    <div class="wordmark" aria-hidden="true">FOCVS</div>
+                    <div class="project-badge badge-new">Nuevo</div>
+                </div>
+                <div class="project-info">
+                    <div class="project-type">iOS App Nativa</div>
+                    <h3>FOCVS</h3>
+                    <p>Bloqueo de apps que no te prohíbe el móvil: al abrir una app que te roba el tiempo, FOCVS la frena
+                        con una respiración guiada y te enseña tus Recordatorios pendientes. Sin cuenta, sin servidor y
+                        sin rastreo: todo se queda en el iPhone.</p>
+                    <div class="project-tech">
+                        <span>Swift</span>
+                        <span>SwiftUI</span>
+                        <span>Family Controls</span>
+                        <span>Managed Settings</span>
+                        <span>EventKit</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="/focvs/" class="project-link">
+                            <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-external-link"/></svg>
+                            Web
+                        </a>
                     </div>
                 </div>
             </div>
@@ -659,14 +728,14 @@
                         agénticos, hooks, MCP, sub-agents y automatización de tareas de ingeniería.</p>
                     <a href="https://verify.skilljar.com/c/5h86ub6cbtf8" target="_blank" rel="noopener noreferrer"
                         class="cert-link">
-                        <i data-lucide="external-link" style="width: 14px; height: 14px;"></i>
+                        <svg class="icon" width="14" height="14" aria-hidden="true" focusable="false"><use href="#i-external-link"/></svg>
                         Verificar certificado
                     </a>
                 </div>
             </div>
             <div class="cert-card">
                 <div class="cert-logo cert-logo--edu">
-                    <i data-lucide="graduation-cap" style="width: 28px; height: 28px;"></i>
+                    <svg class="icon" width="28" height="28" aria-hidden="true" focusable="false"><use href="#i-graduation-cap"/></svg>
                 </div>
                 <div class="cert-info">
                     <div class="cert-issuer">iFP Grupo Planeta</div>
@@ -678,7 +747,7 @@
             </div>
             <div class="cert-card">
                 <div class="cert-logo cert-logo--edu">
-                    <i data-lucide="graduation-cap" style="width: 28px; height: 28px;"></i>
+                    <svg class="icon" width="28" height="28" aria-hidden="true" focusable="false"><use href="#i-graduation-cap"/></svg>
                 </div>
                 <div class="cert-info">
                     <div class="cert-issuer">FP Grado Medio</div>
@@ -699,7 +768,7 @@
         </div>
         <div class="contact-wrapper-new reveal">
             <div class="contact-card-unified">
-                <img loading="lazy" decoding="async" src="images/personal-photo.jpg" alt="Daniel Benito" class="card-avatar">
+                <img loading="lazy" decoding="async" src="/images/personal-photo.webp" width="80" height="80" alt="Foto de Daniel Benito" class="card-avatar">
                 <div class="card-name">Daniel Benito</div>
                 <div class="card-title">Full Stack & Apple Developer</div>
                 <div class="card-divider"></div>
@@ -709,14 +778,14 @@
 
                 <div class="card-contact-list">
                     <a href="mailto:idanibenito2@gmail.com" class="card-contact-item">
-                        <i data-lucide="mail" class="card-contact-icon"></i>
+                        <svg class="icon card-contact-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>
                         <span>idanibenito2@gmail.com</span>
                     </a>
                     <a href="tel:+34601185393" class="card-contact-item">
-                        <i data-lucide="phone" class="card-contact-icon"></i>
+                        <svg class="icon card-contact-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
                         <span>+34 601 185 393</span>
                     </a>
-                    <a href="https://linkedin.com/in/iDanielBenito" target="_blank" rel="noopener noreferrer"
+                    <a href="https://www.linkedin.com/in/iDanielBenito" target="_blank" rel="noopener noreferrer"
                         class="card-contact-item">
                         <svg class="card-contact-icon" width="18" height="18" fill="currentColor"><use href="#icon-linkedin"/></svg>
                         <span>/in/iDanielBenito</span>
@@ -735,7 +804,7 @@
                         aria-label="GitHub">
                         <svg width="18" height="18" fill="currentColor"><use href="#icon-github"/></svg>
                     </a>
-                    <a href="https://linkedin.com/in/iDanielBenito" target="_blank" rel="noopener noreferrer"
+                    <a href="https://www.linkedin.com/in/iDanielBenito" target="_blank" rel="noopener noreferrer"
                         class="social-link" aria-label="LinkedIn">
                         <svg width="18" height="18" fill="currentColor"><use href="#icon-linkedin"/></svg>
                     </a>
@@ -750,9 +819,11 @@
         </div>
     </section>
 
+    </main>
+
     <!-- Scroll to Top Button -->
     <button id="scrollToTop" class="scroll-to-top" aria-label="Volver arriba">
-        <i data-lucide="arrow-up"></i>
+        <svg class="icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg>
     </button>
 
     <!-- Footer -->
@@ -760,41 +831,11 @@
         <p>&copy; 2026 Daniel Benito Diaz. Crafted with code.</p>
         <div class="footer-links">
             <a href="https://github.com/idanidev" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://linkedin.com/in/iDanielBenito" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/iDanielBenito" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="mailto:idanibenito2@gmail.com">Email</a>
         </div>
     </footer>
 
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest" defer></script>
-
-    <!-- AnimeJS Library -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"
-        integrity="sha512-aNMyYYxdIxIaot0Y1/PLuEu3eipGCmsEUBrUq+7aVyPGMFH8z0eTP0tkqAvv34fzN6z+201d3T8HPb1svWSKHQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
-
-    <!-- Custom Scripts - Optimized -->
-    <script src="js/animations-optimized.js" defer></script>
-    <script src="js/hero-effects.js" defer></script>
-    <script src="js/mobile-menu.js" defer></script>
-    <script src="js/scroll-to-top.js" defer></script>
-    <script src="js/app-optimized.js" defer></script>
-
-    <!-- Initialize Lucide Icons -->
-    <script>
-        window.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });
-
-        // Force avatar visibility on mobile (desktop uses JS animation)
-        window.addEventListener('DOMContentLoaded', function () {
-            if (window.innerWidth > 768) return;
-            const avatar = document.querySelector('#hero-avatar');
-            const avatarImg = document.querySelector('#hero-avatar img');
-            if (avatar && avatarImg) {
-                avatar.style.cssText = 'display: block !important; opacity: 1 !important; visibility: visible !important;';
-                avatarImg.style.cssText = 'display: block !important; opacity: 1 !important; visibility: visible !important; width: 140px !important; height: 140px !important; border-radius: 50%; margin: 0 auto;';
-            }
-        });
-    </script>
 </body>
 
 </html>

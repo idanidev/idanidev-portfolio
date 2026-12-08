@@ -1,0 +1,6 @@
+# Si encuentras un fallo de seguridad en dvni.dev o en alguna de mis apps, escríbeme.
+# If you find a security issue on dvni.dev or in any of my apps, please email me.
+Contact: mailto:idanibenito2@gmail.com
+Expires: 2027-12-08T00:00:00.000Z
+Preferred-Languages: es, en
+Canonical: https://dvni.dev/.well-known/security.txt

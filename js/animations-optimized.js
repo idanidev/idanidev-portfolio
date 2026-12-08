@@ -389,6 +389,14 @@ class OptimizedAnimations {
 
 // Initialize animations
 document.addEventListener("DOMContentLoaded", () => {
+  // Sin animaciones si el sistema pide reducir movimiento o si anime.js no ha cargado:
+  // todo se muestra tal cual, sin esperar al fallback.
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduceMotion || typeof window.anime !== "function") {
+    document.querySelectorAll(".reveal").forEach((el) => el.classList.add("active"));
+    return;
+  }
+
   new OptimizedAnimations();
 
   // Fallback: ensure all elements become visible after page load
