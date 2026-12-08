@@ -1,59 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Mapa de la web de InSync. Para que los buscadores lo encuentren, el robots.txt de la raíz del
-     portfolio tiene que llevar: Sitemap: https://idanidev-portfolio.vercel.app/insync/sitemap.xml -->
+     portfolio tiene que llevar: Sitemap: https://dvni.dev/insync/sitemap.xml -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://idanidev-portfolio.vercel.app/insync/</loc>
+    <loc>https://dvni.dev/insync/</loc>
     <lastmod>2026-10-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://idanidev-portfolio.vercel.app/insync/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://idanidev-portfolio.vercel.app/insync/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://idanidev-portfolio.vercel.app/insync/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dvni.dev/insync/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dvni.dev/insync/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dvni.dev/insync/"/>
   </url>
   <url>
-    <loc>https://idanidev-portfolio.vercel.app/insync/en/</loc>
+    <loc>https://dvni.dev/insync/en/</loc>
     <lastmod>2026-10-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://idanidev-portfolio.vercel.app/insync/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://idanidev-portfolio.vercel.app/insync/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://idanidev-portfolio.vercel.app/insync/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dvni.dev/insync/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dvni.dev/insync/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dvni.dev/insync/"/>
   </url>
   <url>
-    <loc>https://idanidev-portfolio.vercel.app/insync/novedades.html</loc>
+    <loc>https://dvni.dev/insync/novedades.html</loc>
     <lastmod>2026-10-05</lastmod>
   </url>
   <url>
-    <loc>https://idanidev-portfolio.vercel.app/insync/privacidad.html</loc>
+    <loc>https://dvni.dev/insync/privacidad.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://idanidev-portfolio.vercel.app/insync/privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://idanidev-portfolio.vercel.app/insync/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dvni.dev/insync/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dvni.dev/insync/en/privacy.html"/>
   </url>
   <url>
-    <loc>https://idanidev-portfolio.vercel.app/insync/en/privacy.html</loc>
+    <loc>https://dvni.dev/insync/en/privacy.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://idanidev-portfolio.vercel.app/insync/privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://idanidev-portfolio.vercel.app/insync/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dvni.dev/insync/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dvni.dev/insync/en/privacy.html"/>
   </url>
   <url>
-    <loc>https://idanidev-portfolio.vercel.app/insync/aviso-legal.html</loc>
+    <loc>https://dvni.dev/insync/aviso-legal.html</loc>
     <lastmod>2026-10-08</lastmod>
   </url>
   <url>
-    <loc>https://idanidev-portfolio.vercel.app/insync/turnos-en-pareja.html</loc>
+    <loc>https://dvni.dev/insync/turnos-en-pareja.html</loc>
     <lastmod>2026-10-10</lastmod>
   </url>
   <url>
-    <loc>https://idanidev-portfolio.vercel.app/insync/apps-turnos-pareja.html</loc>
+    <loc>https://dvni.dev/insync/apps-turnos-pareja.html</loc>
     <lastmod>2026-10-10</lastmod>
   </url>
   <url>
-    <loc>https://idanidev-portfolio.vercel.app/insync/insync-o-timetree.html</loc>
+    <loc>https://dvni.dev/insync/insync-o-timetree.html</loc>
     <lastmod>2026-10-10</lastmod>
   </url>
   <url>
-    <loc>https://idanidev-portfolio.vercel.app/insync/turnos-enfermeria.html</loc>
+    <loc>https://dvni.dev/insync/turnos-enfermeria.html</loc>
     <lastmod>2026-10-10</lastmod>
   </url>
   <url>
-    <loc>https://idanidev-portfolio.vercel.app/insync/turnos-policia-guardia-civil.html</loc>
+    <loc>https://dvni.dev/insync/turnos-policia-guardia-civil.html</loc>
     <lastmod>2026-10-10</lastmod>
   </url>
 </urlset>

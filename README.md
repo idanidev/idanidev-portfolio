@@ -1,207 +1,73 @@
-# 💼 Portfolio Ultra-Moderno - Daniel Benito Díaz
+# dvni.dev · Portfolio de Daniel Benito Díaz
 
-Portfolio profesional de Full Stack Developer con animaciones AnimeJS avanzadas, efectos interactivos 3D y diseño super responsive.
+Portfolio de full-stack e iOS, y webs de mis apps. Publicado en **https://dvni.dev** con Vercel.
 
-## ✨ Características Premium
+## Qué hay en cada ruta
 
-### 🎬 Animaciones AnimeJS Avanzadas
-- **Hero Section**:
-  - Wave animation en el título con efecto de onda
-  - Typewriter effect en la descripción
-  - Botones con animación de flotación y rotación continua
-  - Gradiente de fondo animado
-  - Counter animado para estadísticas
+| Ruta | Qué es |
+|------|--------|
+| `/` | Portfolio (`index.html`, `css/`, `js/`, `images/`) |
+| `/en/` | Portfolio en inglés, generado desde `index.html` (ver más abajo) |
+| `/cv/` | CV en español e inglés (`/cv/en/`), con los PDF para descargar |
+| `/all1fit/` | Web de All1Fit, con su política de privacidad (`/all1fit/privacidad.html`) |
+| `/clarity/`, `/iturn/` | Soporte y política de privacidad de Clarity e iTurn (`soporte.html`, `privacidad.html`) |
+| `/insync/` | Web de InSync, en español e inglés (`/insync/en/`), con guías, privacidad y soporte |
+| `/focvs/` | Web de FOCVS, en español e inglés (`/focvs/en/`) |
+| `/rentalmngr/` | Web de RentalMngr, con privacidad y soporte |
+| `/privacy-policy.html` | Política de privacidad antigua de RentalMngr (se mantiene por los enlaces ya publicados) |
 
-- **Skills Cards**:
-  - Entrada con bounce elástico
-  - Iconos con rotación 360° y scale
-  - Tags con flip 3D secuencial
-  - Pulse de brillo continuo
-  - Parallax interno al mover el mouse
+Otros ficheros del sitio: `sitemap.xml` e `insync/sitemap.xml` (los dos declarados en `robots.txt`), `llms.txt` e `insync/llms.txt` (resúmenes para IAs), `404.html`, `.well-known/security.txt` y `site.webmanifest`.
 
-- **Projects**:
-  - Cards con perspectiva 3D
-  - Mockup con flip y scale
-  - Líneas de código con efecto typing
-  - Hover con animación de líneas
-  - Tech tags con rotación
+## Probar en local
 
-- **Timeline**:
-  - Dots con ripple effect
-  - Contenido con slide y rotación
-  - Pulse continuo en dots
-  - Cascade animation en items de lista
-
-- **Efectos Globales**:
-  - Floating shapes animadas (emojis flotantes)
-  - Mouse trail con partículas
-  - Scroll progress bar
-  - Background shapes morphing
-  - Parallax scroll en múltiples capas
-
-### 🎯 Efectos Interactivos
-
-1. **Hover Effects 3D**:
-   - Skill cards con parallax interno
-   - Project cards con tilt 3D
-   - Contact card con rotación 3D
-   - Navigation links con underline animado
-
-2. **Click Effects**:
-   - Ripple effect en todos los botones
-   - Expanding circle en skill cards
-   - Stats con animación de bounce al hacer click
-
-3. **Morphing Effects**:
-   - Botones con cambio de border-radius
-   - Shimmer continuo en hover
-   - Color transitions suaves
-
-4. **Scroll Animations**:
-   - Text reveal por palabras
-   - Parallax en hero content
-   - Intersection Observer para todas las secciones
-
-### 📱 Super Responsive
-
-#### Breakpoints Optimizados:
-- **Large Desktop**: 1920px+ (fuentes más grandes)
-- **Desktop**: 1440px - 1919px (layout completo)
-- **Laptop**: 1024px - 1439px (optimizado)
-- **Tablet Landscape**: 900px - 1023px (2 columnas)
-- **Tablet Portrait**: 768px - 899px (columna única)
-- **Mobile Large**: 640px - 767px (optimizado touch)
-- **Mobile Medium**: 480px - 639px (compacto)
-- **Mobile Small**: 320px - 479px (minimal)
-
-#### Características Responsive:
-- **Menu Hamburguesa** animado para móvil
-- **Touch Gestures**: Swipe detection en project cards
-- **Tap Feedback**: Animaciones específicas para touch
-- **Landscape Mode**: Optimizado para orientación horizontal
-- **Reduced Motion**: Soporte para prefers-reduced-motion
-- **High DPI**: Optimizado para pantallas Retina
-- **Print Styles**: Versión imprimible
-
-## 🚀 Instalación
-
-### Usar Python3 (Recomendado)
 ```bash
-cd /Users/dani/Proyectos/iDanidevPortafolio
-python3 -m http.server 8000
-```
-Visita: http://localhost:8000
-
-### Alternativas
-```bash
-# Con PHP
-php -S localhost:8000
-
-# Con Node.js
-npx http-server
-
-# Abrir directamente
-open index.html
+./start.sh            # o: python3 -m http.server 8000
 ```
 
-## 🎯 Secciones
+Y abrir http://localhost:8000. Las rutas de la portada son absolutas (`/css/…`), así que hay que servir la carpeta raíz, no abrir el HTML con doble clic.
 
-1. **Hero** - Presentación con animaciones espectaculares
-2. **Skills** - Cards interactivas con efectos 3D
-3. **Projects** - Proyectos con mockups animados
-4. **Experience** - Timeline con animaciones en scroll
-5. **Contact** - Información con efectos ripple
+## Scripts (`scripts/`)
 
-## 🛠️ Stack Tecnológico
+| Script | Para qué |
+|--------|----------|
+| `node scripts/check-site.mjs` | Revisa la web: enlaces y anclas internas, nada cargado de otros dominios, JSON-LD, canonicals, sitemaps y `vercel.json`. Sin dependencias; lo corre GitHub Actions en cada PR. |
+| `python3 scripts/build-en.py` | Regenera `en/index.html` desde `index.html`. **Ejecútalo cada vez que cambies la portada.** Si un texto español ha cambiado, falla y te dice cuál, para que actualices su traducción en el propio script. |
+| `node scripts/make-cv-pdf.js` | Regenera los PDF del CV desde `/cv/` y `/cv/en/`. |
+| `node scripts/make-og.js [filtro]` | Regenera las imágenes para compartir (1200x630). |
 
-- **HTML5** - Estructura semántica
-- **CSS3** - Variables, Grid, Flexbox, Animations
-- **JavaScript ES6+** - Clases, Modules
-- **AnimeJS 3.2.2** - Animaciones premium
+Los dos últimos necesitan Playwright con Chromium y la web servida en local en el puerto 8765 (`python3 -m http.server 8765`).
 
-## 💡 Características Destacadas
+## Vercel (`vercel.json`)
 
-### Performance ⚡
-- CSS modular cargado por prioridad
-- JavaScript con clases organizadas
-- Lazy animations con IntersectionObserver
-- RequestAnimationFrame para smooth animations
+- **Dominio**: `idanidev-portfolio.vercel.app` redirige con un 308 a `https://dvni.dev`, conservando la ruta. Las URLs de vista previa no se tocan.
+- **Cabeceras de seguridad** en todo el sitio: CSP (solo recursos del propio dominio), `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, HSTS y COOP.
+- **Caché**: fuentes un año (`immutable`) e imágenes una semana.
+- **`.vercelignore`**: los scripts, el README y `.github/` no se publican.
 
-### Accesibilidad ♿
-- ARIA labels completos
-- Keyboard navigation
-- Focus states visibles
-- Reduced motion support
+La CSP permite scripts y estilos inline porque las páginas de InSync los usan. Si alguna página carga algo de otro dominio, hay que añadirlo a la CSP o el navegador lo bloqueará.
 
-### Mobile 📱
-- Touch gestures
-- Swipe detection
-- Tap feedback
-- Menu hamburguesa animado
+## Sin dependencias externas
 
-## 🎨 Personalización
+La web no hace ninguna petición a terceros:
 
-### Cambiar Colores
-```css
-/* css/variables.css */
-:root {
-    --accent-cyan: #TU_COLOR;
-    --accent-purple: #TU_COLOR;
-}
-```
+- **Fuentes**: Outfit (variable) y Space Mono en `fonts/`, sacadas de los paquetes `@fontsource-variable/outfit` y `@fontsource/space-mono` (licencia SIL OFL, incluida).
+- **anime.js 3.2.2** en `js/vendor/anime.min.js`, sacado del paquete npm `animejs@3.2.2`. Si no carga, la web se ve igual, solo que sin animaciones.
+- **Iconos**: sprite SVG de [Lucide](https://lucide.dev) (`lucide-static`, ISC) incrustado al principio de `index.html`. Para añadir uno, copia su `<symbol id="i-nombre">` y úsalo con `<svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-nombre"/></svg>`.
 
-### Modificar Animaciones
-```javascript
-/* js/advanced-animations.js */
-anime({
-    duration: 1200,  // ms
-    easing: 'easeOutExpo'
-});
-```
+Para actualizar una de estas piezas, descarga la versión nueva del paquete npm, sustituye el fichero y revisa sus notas de versión.
 
-## 🔧 Debug Mode
+## Accesibilidad y rendimiento
 
-```
-http://localhost:8000?debug
-```
-Ver contador de FPS en pantalla.
+- Enlace «Saltar al contenido», foco visible y menú móvil con `aria-expanded`, cierre con Escape y foco atrapado mientras está abierto.
+- Con «reducir movimiento» activado en el sistema, no se ejecuta ninguna animación.
+- Imágenes en WebP al tamaño al que se muestran, con `width`/`height` para que la página no salte al cargar.
+- El menú móvil toma sus textos del idioma de la página (`<html lang>`).
 
-## 📦 Estructura
+## Automatización en GitHub
 
-```
-iDanidevPortafolio/
-├── index.html
-├── css/
-│   ├── variables.css
-│   ├── base.css
-│   ├── components.css
-│   ├── sections.css
-│   ├── animations.css
-│   └── responsive.css
-├── js/
-│   ├── animations.js
-│   ├── advanced-animations.js
-│   ├── interactive-effects.js
-│   ├── mobile-menu.js
-│   └── app.js
-└── assets/
-    └── images/
-```
+- `.github/workflows/check.yml`: ejecuta `scripts/check-site.mjs` en cada pull request y en cada push a `main`.
+- `.github/dependabot.yml`: propone una vez al mes actualizar las acciones del flujo. La web no tiene dependencias de npm en producción.
 
-## 👤 Autor
+## Autor
 
-**Daniel Benito Díaz**
-- GitHub: [@idanidev](https://github.com/idanidev)
-- LinkedIn: [/in/iDanielBenito](https://linkedin.com/in/iDanielBenito)
-- Email: idanibenito2@gmail.com
-
-## 🙏 Créditos
-
-- [AnimeJS](https://animejs.com/) - Librería de animaciones
-- [Google Fonts](https://fonts.google.com/) - Tipografías
-
----
-
-⭐ **Dale una estrella si te gusta!**
-
-💻 **Desarrollado con 💜 y mucho AnimeJS**
+**Daniel Benito Díaz** · [GitHub](https://github.com/idanidev) · [LinkedIn](https://www.linkedin.com/in/iDanielBenito) · idanibenito2@gmail.com

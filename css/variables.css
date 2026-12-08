@@ -19,8 +19,8 @@
     --gradient-3: linear-gradient(135deg, #00d4ff 0%, #4a9eff 100%);
 
     /* Fonts */
-    --font-main: 'Outfit', sans-serif;
-    --font-mono: 'Space Mono', monospace;
+    --font-main: 'Outfit Variable', 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'Space Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
     /* Spacing */
     --spacing-xs: 0.5rem;

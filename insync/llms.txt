@@ -26,20 +26,20 @@ Sin anuncios y sin vender datos. No pide la ubicación, y a las fotos que se adj
 
 ## Guías
 
-- [Cómo compartir los turnos con tu pareja y ver qué días libráis los dos](https://idanidev-portfolio.vercel.app/insync/turnos-en-pareja.html)
-- [Apps para compartir turnos en pareja: comparativa de InSync, Supershift, TimeTree, Calendarity y el calendario de Google o de Apple](https://idanidev-portfolio.vercel.app/insync/apps-turnos-pareja.html)
-- [InSync o TimeTree para parejas que trabajan a turnos](https://idanidev-portfolio.vercel.app/insync/insync-o-timetree.html)
-- [Calendario de turnos para enfermería y TCAE](https://idanidev-portfolio.vercel.app/insync/turnos-enfermeria.html)
-- [Cuadrante de turnos de policía y Guardia Civil](https://idanidev-portfolio.vercel.app/insync/turnos-policia-guardia-civil.html)
+- [Cómo compartir los turnos con tu pareja y ver qué días libráis los dos](https://dvni.dev/insync/turnos-en-pareja.html)
+- [Apps para compartir turnos en pareja: comparativa de InSync, Supershift, TimeTree, Calendarity y el calendario de Google o de Apple](https://dvni.dev/insync/apps-turnos-pareja.html)
+- [InSync o TimeTree para parejas que trabajan a turnos](https://dvni.dev/insync/insync-o-timetree.html)
+- [Calendario de turnos para enfermería y TCAE](https://dvni.dev/insync/turnos-enfermeria.html)
+- [Cuadrante de turnos de policía y Guardia Civil](https://dvni.dev/insync/turnos-policia-guardia-civil.html)
 
 ## Enlaces
 
 - [Descarga en la App Store](https://apps.apple.com/app/id6798864347)
-- [Web en español](https://idanidev-portfolio.vercel.app/insync/)
-- [Web en inglés](https://idanidev-portfolio.vercel.app/insync/en/)
-- [Política de privacidad](https://idanidev-portfolio.vercel.app/insync/privacidad.html)
-- [Soporte](https://idanidev-portfolio.vercel.app/insync/soporte.html)
-- [Novedades de cada versión](https://idanidev-portfolio.vercel.app/insync/novedades.html)
+- [Web en español](https://dvni.dev/insync/)
+- [Web en inglés](https://dvni.dev/insync/en/)
+- [Política de privacidad](https://dvni.dev/insync/privacidad.html)
+- [Soporte](https://dvni.dev/insync/soporte.html)
+- [Novedades de cada versión](https://dvni.dev/insync/novedades.html)
 - Contacto: idanideveloper@gmail.com
 
 ## In English

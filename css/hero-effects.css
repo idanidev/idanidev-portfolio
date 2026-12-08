@@ -5,6 +5,7 @@
     display: inline-block;
     overflow: hidden;
     vertical-align: bottom;
+    padding: 0 0.04em; /* que el recorte durante la entrada no se coma el borde de las letras */
 }
 
 .word {
@@ -145,9 +146,11 @@
         transform: none !important;
     }
 
+    /* Sin animación, las capas del glitch se quedarían fijas encima del nombre */
     .glitch::before,
     .glitch::after {
         animation: none !important;
+        display: none !important;
     }
 
     .hero-particles {

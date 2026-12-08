@@ -23,37 +23,21 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, { passive: true });
 
-    // Smooth scroll to top with animation
-    scrollToTopBtn.addEventListener('click', () => {
-        // Anime.js smooth scroll
-        anime({
-            targets: 'html, body',
-            scrollTop: 0,
-            duration: 800,
-            easing: 'easeInOutQuad'
-        });
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-        // Button animation on click
+    scrollToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+        // Devuelve el foco arriba para quien navega con teclado
+        const skip = document.querySelector('.skip-link');
+        if (skip) skip.focus({ preventScroll: true });
+
+        if (reduceMotion || typeof window.anime !== 'function') return;
         anime({
             targets: scrollToTopBtn,
             scale: [1, 0.9, 1],
             rotate: [0, -10, 0],
             duration: 400,
             easing: 'easeOutElastic(1, .5)'
-        });
-    });
-
-    // Add pulse animation when button appears
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                anime({
-                    targets: scrollToTopBtn,
-                    scale: [1, 1.1, 1],
-                    duration: 600,
-                    easing: 'easeOutElastic(1, .5)'
-                });
-            }
         });
     });
 });

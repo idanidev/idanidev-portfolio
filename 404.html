@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#0a0e1a">
+    <title>Página no encontrada · dvni.dev</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/variables.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            min-height: 100vh; min-height: 100dvh;
+            display: grid; place-items: center;
+            padding: 2rem 1.5rem;
+            background: radial-gradient(circle at 50% 0%, rgba(0, 212, 255, 0.12), transparent 60%), var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-main);
+            text-align: center;
+        }
+        main { max-width: 34rem; }
+        .codigo {
+            font-family: var(--font-mono); font-size: clamp(4rem, 18vw, 7rem); font-weight: 700; line-height: 1;
+            background: var(--gradient-1); -webkit-background-clip: text; background-clip: text; color: transparent;
+            margin-bottom: 1rem;
+        }
+        h1 { font-size: 1.6rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.75rem; }
+        p { color: var(--text-secondary); line-height: 1.65; margin-bottom: 2rem; }
+        .boton {
+            display: inline-block; padding: 0.9rem 1.75rem; border-radius: var(--radius-md);
+            background: var(--gradient-1); color: var(--bg-primary); font-weight: 600; text-decoration: none;
+        }
+        .otras { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.25rem; margin-top: 2rem; font-size: 0.95rem; }
+        .otras a { color: var(--accent-cyan); }
+        :focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 3px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="codigo" aria-hidden="true">404</div>
+        <h1>Esta página no existe</h1>
+        <p>El enlace está mal o la página se ha movido. Lo demás sigue en su sitio.</p>
+        <a class="boton" href="/">Ir al portfolio</a>
+        <nav class="otras" aria-label="Otras páginas">
+            <a href="/insync/">InSync</a>
+            <a href="/focvs/">FOCVS</a>
+            <a href="/rentalmngr/">RentalMngr</a>
+        </nav>
+    </main>
+</body>
+</html>
