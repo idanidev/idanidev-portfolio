@@ -318,3 +318,43 @@
         margin-top: 2rem !important;
     }
 }
+
+/* ===== Legibilidad en móvil =====
+   Con la letra base a 16 px (ver responsive.css): nombre del hero con presencia,
+   títulos sin letras pegadas y etiquetas que no bajen de 12 px. */
+@media (max-width: 767px) {
+    .hero h1 {
+        font-size: clamp(2.3rem, 11vw, 3rem) !important;
+        line-height: 1.08 !important;
+    }
+
+    .section-title {
+        letter-spacing: -0.02em !important;
+    }
+
+    .section-tag,
+    .skill-tag,
+    .project-tech span,
+    .is-shot figcaption,
+    .project-badge,
+    .featured-label,
+    .project-type,
+    .timeline-date {
+        font-size: 0.75rem !important;
+    }
+
+    .project-info h3 {
+        letter-spacing: -0.01em !important;
+    }
+}
+
+/* Zonas táctiles de al menos 44 px de alto en los enlaces pequeños */
+.footer-links a,
+.is-footer-links a,
+.is-link,
+.cert-link,
+.card-contact-item {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}

@@ -226,7 +226,7 @@ T = [
 ('<div class="featured-label">PROYECTO DESTACADO</div>', '<div class="featured-label">FEATURED PROJECT</div>'),
 ('iOS App - Publicada en App Store', 'iOS app · On the App Store'),
 ('''<p>App de fitness completa publicada en el App Store. Tracking de RM para CrossFit, entrenamientos
-                    híbridos, temporizador Tabata con Live Activities, integracion con HealthKit y Apple Watch companion
+                    híbridos, temporizador Tabata con Live Activities, integración con HealthKit y Apple Watch companion
                     app. La app definitiva para atletas.</p>''',
  '''<p>A complete fitness app on the App Store. One-rep-max tracking for CrossFit, hybrid workouts, a Tabata
                     timer with Live Activities, HealthKit integration and an Apple Watch companion app. Built for
@@ -238,9 +238,14 @@ T = [
  '''<p>Personal expense tracker with detailed charts, smart categories and Firebase sync.
                         A minimal design focused on making the numbers clear.</p>'''),
 ('alt="Pantalla de iTurn en un iPhone"', 'alt="iTurn screen on an iPhone"'),
-('<p>App iOS para importar tu calendario laboral desde PDF y consultarlo en tu iPhone. Pago unico, sin suscripciones. Detección automática de turnos y sincronización con el calendario nativo.</p>',
+('<p>App iOS para importar tu calendario laboral desde PDF y consultarlo en tu iPhone. Pago único, sin suscripciones. Detección automática de turnos y sincronización con el calendario nativo.</p>',
  '<p>iOS app that imports your work schedule from a PDF so you can check it on your iPhone. One-time purchase, no subscription. Automatic shift detection and sync with the built-in Calendar.</p>'),
 ('Ver web', 'Visit site'),
+('Código de la web', 'Website code'),
+('Código iOS', 'iOS code'),
+('Código web', 'Web app code'),
+('<p>&copy; 2026 Daniel Benito Díaz · dvni.dev</p>', '<p>&copy; 2026 Daniel Benito Díaz · dvni.dev</p>'),
+('<span>Desliza</span>', '<span>Scroll</span>'),
 ('alt="Icono de RepoMind"', 'alt="RepoMind icon"'),
 ('<div class="project-badge badge-new">Nuevo</div>', '<div class="project-badge badge-new">New</div>'),
 ('<div class="project-type">iOS App Nativa</div>', '<div class="project-type">Native iOS app</div>'),
@@ -250,13 +255,13 @@ T = [
                         text. A development assistant with built-in AI.</p>'''),
 ('alt="Icono de RentalMngr"', 'alt="RentalMngr icon"'),
 ('''<p>Sistema completo para gestionar propiedades de alquiler, habitaciones, inquilinos, contratos y finanzas.
-                        App iOS nativa y webapp full-stack con panel de administracion y pagos en tiempo real.</p>''',
+                        App iOS nativa y webapp full-stack con panel de administración y pagos en tiempo real.</p>''',
  '''<p>A complete system for managing rental properties, rooms, tenants, contracts and finances.
                         Native iOS app plus a full-stack web app with an admin panel and real-time payments.</p>'''),
 ('Página de la app', 'App page (Spanish)'),
 ('alt="Portada de la web de Brahma Sant Pere Pescador"', 'alt="Home page of the Brahma Sant Pere Pescador website"'),
 ('<div class="project-type">Web App - Producción</div>', '<div class="project-type">Web app · In production</div>'),
-('<p>Web profesional para criadero de gallinas Brahma ornamentales. Catalogo de variedades, galería, mapa interactivo con Leaflet y diseño responsive con animaciones fluidas.</p>',
+('<p>Web profesional para criadero de gallinas Brahma ornamentales. Catálogo de variedades, galería, mapa interactivo con Leaflet y diseño responsive con animaciones fluidas.</p>',
  '<p>Professional website for a breeder of ornamental Brahma chickens. Breed catalogue, gallery, an interactive Leaflet map and a responsive design with smooth animations.</p>'),
 ('''<p>Bloqueo de apps que no te prohíbe el móvil: al abrir una app que te roba el tiempo, FOCVS la frena
                         con una respiración guiada y te enseña tus Recordatorios pendientes. Sin cuenta, sin servidor y

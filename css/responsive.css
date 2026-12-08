@@ -133,7 +133,7 @@
 /* ========== TABLET PORTRAIT (768px - 899px) ========== */
 @media (min-width: 768px) and (max-width: 899px) {
   :root {
-    font-size: 14px;
+    font-size: 16px; /* antes 14px: en el móvil el texto quedaba en 11 px y las etiquetas en 8 */
   }
 
   .hero-wrapper {
@@ -252,7 +252,7 @@
 /* ========== MOBILE LARGE (640px - 767px) ========== */
 @media (min-width: 640px) and (max-width: 767px) {
   :root {
-    font-size: 14px;
+    font-size: 16px; /* antes 14px: en el móvil el texto quedaba en 11 px y las etiquetas en 8 */
   }
 
   /* Hide avatar on mobile */
@@ -427,7 +427,7 @@
 /* ========== MOBILE MEDIUM (480px - 639px) ========== */
 @media (min-width: 480px) and (max-width: 639px) {
   :root {
-    font-size: 13px;
+    font-size: 16px; /* antes 13px: en el móvil el texto quedaba en 11 px y las etiquetas en 8 */
   }
 
   .hero-wrapper {
@@ -580,7 +580,7 @@
 /* ========== MOBILE SMALL (320px - 479px) ========== */
 @media (max-width: 479px) {
   :root {
-    font-size: 12px;
+    font-size: 16px; /* antes 12px: en el móvil el texto quedaba en 11 px y las etiquetas en 8 */
   }
 
   /* Hero wrapper mobile */
