@@ -9,6 +9,10 @@ class MobileMenu {
         this.isOpen = false;
         this.reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         this.canAnimate = typeof window.anime === 'function' && !this.reduceMotion;
+        // Textos según el idioma de la página (<html lang>): la portada existe en español y en inglés.
+        this.t = document.documentElement.lang.startsWith('en')
+            ? { open: 'Open menu', close: 'Close menu', menu: 'Menu' }
+            : { open: 'Abrir menú', close: 'Cerrar menú', menu: 'Menú' };
         this.init();
     }
 
@@ -149,7 +153,7 @@ class MobileMenu {
         const hamburger = document.createElement('button');
         hamburger.type = 'button';
         hamburger.className = 'hamburger';
-        hamburger.setAttribute('aria-label', 'Abrir menú');
+        hamburger.setAttribute('aria-label', this.t.open);
         hamburger.setAttribute('aria-expanded', 'false');
         hamburger.setAttribute('aria-controls', 'mobile-menu');
         hamburger.innerHTML = `
@@ -173,12 +177,12 @@ class MobileMenu {
         mobileMenu.id = 'mobile-menu';
         mobileMenu.setAttribute('role', 'dialog');
         mobileMenu.setAttribute('aria-modal', 'true');
-        mobileMenu.setAttribute('aria-label', 'Menú');
+        mobileMenu.setAttribute('aria-label', this.t.menu);
 
         const closeBtn = document.createElement('button');
         closeBtn.type = 'button';
         closeBtn.className = 'mobile-menu-close';
-        closeBtn.setAttribute('aria-label', 'Cerrar menú');
+        closeBtn.setAttribute('aria-label', this.t.close);
         closeBtn.innerHTML = '<svg class="icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-x"/></svg>';
         mobileMenu.appendChild(closeBtn);
         this.closeBtn = closeBtn;
@@ -205,7 +209,9 @@ class MobileMenu {
         // Los enlaces del menú hacen el scroll suave igual que los del menú de escritorio
         this.mobileLinks.forEach(link => {
             link.addEventListener('click', (e) => {
-                const target = document.querySelector(link.getAttribute('href'));
+                const href = link.getAttribute('href');
+                // Solo las anclas de esta página (#...); el resto (p. ej. el cambio de idioma) navega normal
+                const target = href.startsWith('#') ? document.querySelector(href) : null;
                 this.close(false);
                 if (!target) return;
                 e.preventDefault();
@@ -248,7 +254,7 @@ class MobileMenu {
     open() {
         this.isOpen = true;
         this.hamburger.setAttribute('aria-expanded', 'true');
-        this.hamburger.setAttribute('aria-label', 'Cerrar menú');
+        this.hamburger.setAttribute('aria-label', this.t.close);
         this.mobileMenu.classList.add('active');
         this.overlay.classList.add('active');
         document.body.style.overflow = 'hidden';
@@ -270,7 +276,7 @@ class MobileMenu {
         if (!this.isOpen) return;
         this.isOpen = false;
         this.hamburger.setAttribute('aria-expanded', 'false');
-        this.hamburger.setAttribute('aria-label', 'Abrir menú');
+        this.hamburger.setAttribute('aria-label', this.t.open);
         this.mobileMenu.classList.remove('active');
         this.overlay.classList.remove('active');
         document.body.style.overflow = '';

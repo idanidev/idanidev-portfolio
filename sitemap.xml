@@ -3,9 +3,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://dvni.dev/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://dvni.dev/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://dvni.dev/en/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://dvni.dev/"/>
         <lastmod>2026-12-08</lastmod>
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://dvni.dev/en/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://dvni.dev/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://dvni.dev/en/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://dvni.dev/"/>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
     </url>
     <url>
         <loc>https://dvni.dev/focvs/</loc>
@@ -34,7 +46,38 @@
         <priority>0.3</priority>
     </url>
     <url>
+        <loc>https://dvni.dev/focvs/soporte.html</loc>
+        <lastmod>2026-12-01</lastmod>
+        <priority>0.4</priority>
+    </url>
+    <url>
+        <loc>https://dvni.dev/focvs/en/support.html</loc>
+        <lastmod>2026-12-01</lastmod>
+        <priority>0.4</priority>
+    </url>
+    <url>
         <loc>https://dvni.dev/rentalmngr/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://dvni.dev/all1fit/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://dvni.dev/cv/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://dvni.dev/cv/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://dvni.dev/cv/en/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://dvni.dev/cv/"/>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://dvni.dev/cv/en/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://dvni.dev/cv/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://dvni.dev/cv/en/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://dvni.dev/cv/"/>
         <lastmod>2026-12-08</lastmod>
         <priority>0.6</priority>
     </url>
