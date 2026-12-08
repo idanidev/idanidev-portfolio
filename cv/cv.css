@@ -1,0 +1,88 @@
+/* CV de Daniel Benito: se lee en pantalla y se imprime en A4 (de aquí sale el PDF). */
+@import url('/css/fonts.css');
+
+:root {
+  --tinta: #12161f; --tinta-2: #4a5263; --tinta-3: #6b7385; --linea: #dde1e8;
+  --acento: #0a7ea4; --acento-2: #e25a3a; --fondo: #ffffff; --papel: #f3f5f8;
+  --sans: 'Outfit Variable', 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--papel); -webkit-text-size-adjust: 100%; }
+body { font: 9.4pt/1.45 var(--sans); color: var(--tinta); -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; border-radius: 3px; }
+
+/* Barra de pantalla (no se imprime). */
+.barra { max-width: 210mm; margin: 0 auto; padding: 18px 0 14px; display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; justify-content: space-between; font-size: 10.5pt; }
+.barra .volver { color: var(--tinta-2); }
+.barra .volver:hover { color: var(--tinta); }
+.barra .acciones { display: flex; gap: 10px; align-items: center; }
+.barra .boton { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; background: var(--tinta); color: #fff; font-weight: 600; }
+.barra .boton:hover { background: var(--acento); }
+.barra .idioma { color: var(--tinta-2); padding: 8px 4px; }
+.barra .idioma:hover { color: var(--tinta); }
+
+/* La hoja. */
+.hoja { width: 210mm; min-height: 297mm; margin: 0 auto 40px; background: var(--fondo); padding: 11mm 14mm 9mm; box-shadow: 0 10px 40px rgba(18, 22, 31, .12); }
+
+.cabeza { display: flex; justify-content: space-between; align-items: flex-end; gap: 10mm; padding-bottom: 4mm; border-bottom: 2px solid var(--tinta); }
+h1 { font-size: 25pt; font-weight: 800; letter-spacing: -.03em; line-height: 1.05; }
+.rol { font-size: 12.5pt; font-weight: 600; margin-top: 1.5mm; background: linear-gradient(90deg, var(--acento), #3d6fd9 55%, var(--acento-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.contacto { list-style: none; text-align: right; font: 8.4pt/1.6 var(--mono); color: var(--tinta-2); }
+.contacto a:hover { color: var(--acento); }
+
+.perfil { margin: 3.5mm 0 0; color: var(--tinta-2); font-size: 9.4pt; }
+.perfil strong { color: var(--tinta); font-weight: 600; }
+
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) 58mm; gap: 8mm; align-items: start; }
+h2 { font: 700 8.2pt/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--acento); margin: 4.2mm 0 2.4mm; display: flex; align-items: center; gap: 3mm; }
+h2::after { content: ""; flex: 1; height: 1px; background: var(--linea); }
+
+.puesto { margin-bottom: 2.8mm; break-inside: avoid; }
+.puesto-cab { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+.puesto h3 { font-size: 10.2pt; font-weight: 700; }
+.puesto h3 span { font-weight: 500; color: var(--tinta-2); }
+.fecha { font: 8pt var(--mono); color: var(--tinta-3); white-space: nowrap; }
+.puesto ul { margin: .8mm 0 0 4.2mm; color: var(--tinta-2); }
+.puesto li { margin-bottom: .2mm; padding-left: .5mm; }
+.puesto li::marker { color: var(--acento); }
+
+.app { margin-bottom: 2.3mm; break-inside: avoid; }
+.app h3 { font-size: 9.7pt; font-weight: 700; display: flex; justify-content: space-between; gap: 4mm; align-items: baseline; }
+.app h3 a:hover { color: var(--acento); }
+.app h3 .fecha { font-weight: 400; }
+.app p { color: var(--tinta-2); font-size: 8.9pt; }
+.app .stack { font: 7.6pt/1.5 var(--mono); color: var(--tinta-3); margin-top: .5mm; }
+
+.lateral .grupo { margin-bottom: 2.4mm; break-inside: avoid; }
+.lateral h3 { font-size: 9.3pt; font-weight: 700; margin-bottom: 1mm; }
+.chips { display: flex; flex-wrap: wrap; gap: 1.2mm; }
+.chips span { font: 7.6pt/1 var(--mono); padding: 1.3mm 1.8mm; border-radius: 1.6mm; background: var(--papel); color: var(--tinta); border: 1px solid var(--linea); }
+.lateral p, .lateral li { font-size: 8.7pt; color: var(--tinta-2); }
+.lateral ul { list-style: none; }
+.lateral li { margin-bottom: 1.6mm; }
+.lateral li strong { display: block; color: var(--tinta); font-size: 9.3pt; }
+.lateral li .fecha { display: block; }
+.lateral p strong { color: var(--tinta); font-weight: 700; }
+.lateral li a { color: var(--acento); }
+
+.pie { margin-top: 3mm; padding-top: 3mm; border-top: 1px solid var(--linea); font: 7.6pt var(--mono); color: var(--tinta-3); display: flex; justify-content: space-between; }
+
+@media screen and (max-width: 820px) {
+  html { background: var(--fondo); }
+  .barra { padding: 14px 18px; }
+  .hoja { width: auto; min-height: 0; box-shadow: none; padding: 6px 18px 30px; margin: 0; }
+  .cabeza { flex-direction: column; align-items: flex-start; gap: 3mm; }
+  .contacto { text-align: left; }
+  .cols { grid-template-columns: 1fr; gap: 0; }
+  .puesto-cab, .app h3 { flex-direction: column; gap: 0; }
+}
+
+@page { size: A4; margin: 0; }
+@media print {
+  html, body { background: #fff; }
+  .barra { display: none; }
+  .hoja { margin: 0; box-shadow: none; min-height: 0; }
+  a[href^="http"], a[href^="mailto"] { color: inherit; }
+}
