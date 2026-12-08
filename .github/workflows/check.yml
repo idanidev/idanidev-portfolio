@@ -1,0 +1,25 @@
+# Revisa la web en cada pull request y en cada push a main:
+# enlaces internos, recursos solo propios, JSON-LD, canonicals, sitemaps y vercel.json.
+name: Revisión de la web
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Revisar la web
+        run: node scripts/check-site.mjs

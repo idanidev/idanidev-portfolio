@@ -1,0 +1,6 @@
+# Ficheros del repositorio que no forman parte de la web publicada.
+.github
+scripts
+README.md
+design.md
+start.sh

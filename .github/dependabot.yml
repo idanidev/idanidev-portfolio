@@ -1,0 +1,10 @@
+# La web no tiene dependencias de npm en producción (fuentes, iconos y anime.js están copiados
+# en el repositorio). Lo único que se actualiza solo son las acciones del flujo de revisión.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: ci
