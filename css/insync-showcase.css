@@ -229,35 +229,8 @@
 }
 
 /* --- Para quién --- */
-.is-who { margin-bottom: 4.5rem; }
-
-.is-chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.55rem;
-    margin-bottom: 1.25rem;
-}
-
-.is-chips li {
-    padding: 0.5rem 1rem;
-    border-radius: var(--radius-full);
-    border: 1px solid var(--is-line);
-    color: #cfe9ee;
-    font-size: 0.9rem;
-}
-
-.is-who p {
-    color: var(--text-secondary);
-    max-width: 760px;
-}
 
 /* --- Paneles a dos columnas --- */
-.is-cols {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.5rem;
-    margin-bottom: 1.5rem;
-}
 
 .is-panel {
     padding: 2rem;
@@ -270,131 +243,10 @@
 
 /* Paneles plegables (<details>): abiertos en escritorio y cerrados en móvil (lo decide app-optimized.js).
    Sin JavaScript se quedan abiertos. Se usa display:block porque <details> no siempre admite flex. */
-.is-fold { display: block; }
-.is-fold > summary {
-    list-style: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    border-radius: 10px;
-}
-.is-fold > summary::-webkit-details-marker { display: none; }
-.is-fold > summary .is-h3 { margin-bottom: 0; }
-.is-fold > summary::after {
-    content: "";
-    flex: none;
-    width: 0.6rem;
-    height: 0.6rem;
-    border-right: 2px solid var(--is-teal);
-    border-bottom: 2px solid var(--is-teal);
-    transform: translateY(-25%) rotate(45deg);
-    transition: transform 0.2s ease;
-}
-.is-fold[open] > summary::after { transform: translateY(25%) rotate(-135deg); }
-.is-fold[open] > summary { margin-bottom: 1.25rem; }
-.is-fold > summary:focus-visible { outline: 2px solid var(--is-teal); outline-offset: 4px; }
-.is-fold .is-link { display: flex; width: fit-content; }
-@media (prefers-reduced-motion: reduce) { .is-fold > summary::after { transition: none; } }
-
-.is-link {
-    margin-top: auto;
-    padding-top: 1.25rem;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    color: var(--is-teal);
-    font-size: 0.92rem;
-    font-weight: 500;
-}
-
-.is-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Precio */
-.is-plans {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1rem;
-}
-
-.is-plan {
-    padding: 1.25rem;
-    border-radius: var(--radius-lg);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    background: rgba(255, 255, 255, 0.02);
-}
-
-.is-plan--pro {
-    border-color: rgba(232, 199, 126, 0.35);
-    background: rgba(232, 199, 126, 0.06);
-}
-
-.is-plan-name {
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    color: var(--is-teal);
-    margin-bottom: 0.35rem;
-}
-
-.is-plan--pro .is-plan-name { color: var(--is-gold); }
-
-.is-plan-price {
-    font-size: 1.35rem;
-    font-weight: 700;
-    margin-bottom: 0.9rem;
-}
-
-.is-plan-price small {
-    font-size: 0.8rem;
-    font-weight: 500;
-    color: var(--text-secondary);
-}
-
-.is-plan ul li {
-    position: relative;
-    padding-left: 1.2rem;
-    margin-bottom: 0.45rem;
-    color: var(--text-secondary);
-    font-size: 0.88rem;
-    line-height: 1.45;
-}
-
-.is-plan ul li::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0.55em;
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: var(--is-teal);
-}
-
-.is-plan--pro ul li::before { background: var(--is-gold); }
-.is-plan ul li strong { color: var(--text-primary); font-weight: 600; }
-
-.is-plan-note {
-    margin-top: 0.6rem;
-    font-size: 0.8rem;
-    color: var(--is-gold);
-}
 
 /* Privacidad */
-.is-checks li {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.7rem;
-    padding: 0.6rem 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-    color: var(--text-secondary);
-    font-size: 0.95rem;
-}
-
-.is-checks li:last-child { border-bottom: none; }
-.is-checks .icon { color: var(--is-teal); margin-top: 0.1rem; }
 
 /* Cómo está hecha */
 .is-panel .project-tech { margin-bottom: 1.25rem; }
@@ -428,41 +280,6 @@
 }
 
 /* Novedades */
-.is-timeline {
-    list-style: none;
-    border-left: 2px solid var(--is-line);
-    margin-left: 0.3rem;
-}
-
-.is-timeline li {
-    position: relative;
-    padding: 0 0 1.1rem 1.4rem;
-    color: var(--text-secondary);
-    font-size: 0.92rem;
-    line-height: 1.55;
-}
-
-.is-timeline li::before {
-    content: '';
-    position: absolute;
-    left: -7px;
-    top: 0.35rem;
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background: #0b1316;
-    border: 2px solid var(--is-teal);
-}
-
-.is-timeline li:first-child::before { background: var(--is-teal); }
-
-.is-timeline span {
-    display: block;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    color: var(--is-teal);
-    margin-bottom: 0.15rem;
-}
 
 /* Guías */
 .is-guides {
@@ -518,14 +335,19 @@
         gap: 3rem;
     }
 
-    .is-cols { grid-template-columns: 1fr; }
+    
     .is-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 640px) {
     .is-gallery { --w: 128px; }
-    .is-plans { grid-template-columns: 1fr; }
-    .is-features { grid-template-columns: 1fr; }
+    /* En el móvil, las funciones van de dos en dos y sin el texto largo: ya están explicadas en /insync/. */
+    .is-features { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin-bottom: 3rem; }
+    .is-feature { padding: 1.1rem; }
+    .is-feature-icon { margin-bottom: 0.7rem; }
+    .is-feature h4 { font-size: 0.95rem; margin-bottom: 0; }
+    .is-feature p { display: none; }
+    
     .is-panel { padding: 1.5rem; }
     .is-cta .btn { flex: 1 1 100%; justify-content: center; }
     .is-guides ul { grid-template-columns: 1fr; }

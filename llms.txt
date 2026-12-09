@@ -1,6 +1,6 @@
 # Daniel Benito Díaz (idanidev)
 
-> Desarrollador full-stack en España con 5 años de experiencia en Angular y Spring Boot (migraciones a gran escala, librerías reutilizables, microservicios) y desarrollador iOS nativo (Swift, SwiftUI) con apps propias en el App Store. Trabaja con desarrollo asistido por IA y automatización con Python.
+> Desarrollador full-stack en España con 5 años de experiencia en Angular y Spring Boot (migraciones a gran escala, librerías reutilizables, microservicios), ahora frontend con React en Baleària, y desarrollador iOS nativo (Swift, SwiftUI) con apps propias en el App Store. Trabaja con desarrollo asistido por IA y automatización con Python.
 
 Web: https://dvni.dev/ · GitHub: https://github.com/idanidev · LinkedIn: https://www.linkedin.com/in/iDanielBenito · Contacto: idanibenito2@gmail.com
 
@@ -13,9 +13,15 @@ Web: https://dvni.dev/ · GitHub: https://github.com/idanidev · LinkedIn: https
 - [Clarity](https://apps.apple.com/us/app/clarity-control-de-gastos/id6762994393): control de gastos personales para iPhone, con entrada por voz y asistente de IA. [Soporte](https://dvni.dev/clarity/soporte.html).
 - [iTurn](https://apps.apple.com/us/app/iturn/id6766271007): importa el calendario laboral desde un PDF al iPhone; sin cuentas ni servidores. [Soporte](https://dvni.dev/iturn/soporte.html).
 
+## Pruebas técnicas
+
+- [Tienda de móviles en React](https://github.com/idanidev/pruebatecnica-frontend-itx): SPA con React 19, TypeScript y Vite; búsqueda en tiempo real, caché de cliente de una hora y 71 tests con Vitest y Testing Library.
+- [API de productos similares](https://github.com/idanidev/pruebatecnica-backend-itx): Spring Boot 3.5 con WebFlux, caché que agrupa peticiones, timeouts y circuit breaker con Resilience4j, arquitectura hexagonal y 24 tests con WireMock.
+
 ## Experiencia
 
-- Naviera Armas (2023 - hoy): Full Stack Developer. Migración de Angular 9 a 16 con librerías propias y microservicios en Spring Boot.
+- Baleària (2026 - hoy): Frontend Developer con React.
+- Naviera Armas (2023 - 2026): Full Stack Developer. Migración de Angular 9 a 16 con librerías propias y microservicios en Spring Boot.
 - Minsait (2022 - 2023): Full Stack Developer con Angular, PrimeNG, Spring Boot y Oracle.
 - NTT Data (2021 - 2022): Salesforce Developer (Vlocity, OmniStudio).
 - Octopus Technologies (2021): Python Developer (Odoo).
