@@ -14,17 +14,17 @@ s = (ROOT / 'index.html').read_text(encoding='utf-8')
 T = [
 # --- <head> ---
 ('<html lang="es">', '<html lang="en">'),
-('content="Daniel Benito Díaz, desarrollador full-stack (Angular, Spring Boot) con 5 años de experiencia y apps iOS propias en el App Store: All1Fit, InSync, Clarity e iTurn."',
- 'content="Daniel Benito Díaz, full-stack developer (Angular, Spring Boot) with 5 years of experience and his own iOS apps on the App Store: All1Fit, InSync, Clarity and iTurn."'),
+('content="Daniel Benito Díaz, desarrollador full-stack (React, Angular, Spring Boot) con 5 años de experiencia y apps iOS propias en el App Store: All1Fit, InSync, Clarity e iTurn."',
+ 'content="Daniel Benito Díaz, full-stack developer (React, Angular, Spring Boot) with 5 years of experience and his own iOS apps on the App Store: All1Fit, InSync, Clarity and iTurn."'),
 ('<link rel="canonical" href="https://dvni.dev/">', '<link rel="canonical" href="https://dvni.dev/en/">'),
-('content="Full-stack con Angular y Spring Boot, y apps iOS nativas en el App Store: All1Fit, InSync, Clarity e iTurn."',
- 'content="Full-stack with Angular and Spring Boot, plus native iOS apps on the App Store: All1Fit, InSync, Clarity and iTurn."'),
+('content="Full-stack con React, Angular y Spring Boot, y apps iOS nativas en el App Store: All1Fit, InSync, Clarity e iTurn."',
+ 'content="Full-stack with React, Angular and Spring Boot, plus native iOS apps on the App Store: All1Fit, InSync, Clarity and iTurn."'),
 ('<meta property="og:url" content="https://dvni.dev/">', '<meta property="og:url" content="https://dvni.dev/en/">'),
 ('https://dvni.dev/images/og-cover.jpg', 'https://dvni.dev/images/og-cover-en.jpg'),
 ('<meta property="og:locale" content="es_ES">\n    <meta property="og:locale:alternate" content="en_GB">',
  '<meta property="og:locale" content="en_GB">\n    <meta property="og:locale:alternate" content="es_ES">'),
-('content="Full-stack con Angular y Spring Boot, y apps iOS nativas en el App Store."',
- 'content="Full-stack with Angular and Spring Boot, plus native iOS apps on the App Store."'),
+('content="Full-stack con React, Angular y Spring Boot, y apps iOS nativas en el App Store."',
+ 'content="Full-stack with React, Angular and Spring Boot, plus native iOS apps on the App Store."'),
 ('<!-- Fuentes propias: sin peticiones a Google Fonts -->', '<!-- Self-hosted fonts: no requests to Google Fonts -->'),
 ('<!-- Datos estructurados -->', '<!-- Structured data -->'),
 ('"@id": "https://dvni.dev/#perfil",\n                "url": "https://dvni.dev/",', '"@id": "https://dvni.dev/en/#profile",\n                "url": "https://dvni.dev/en/",'),
@@ -51,11 +51,11 @@ T = [
 ('alt="Logotipo de iDaniDev"', 'alt="iDaniDev logo"'),
 ('Disponible para nuevos proyectos', 'Open to new projects'),
 ('Hola, soy<br>', "Hi, I'm<br>"),
-('''                    Desarrollador <strong>full-stack</strong> con 5 años de experiencia en <strong>Angular</strong>
+('''                    Desarrollador <strong>full-stack</strong> con 5 años de experiencia en <strong>React</strong>, <strong>Angular</strong>
                     y <strong>Spring Boot</strong>: migraciones a gran escala, librerías reutilizables y
                     microservicios. Desarrollo <strong>iOS nativo (Swift/SwiftUI)</strong> con apps publicadas en el
                     <strong>App Store</strong> y foco creciente en desarrollo asistido por <strong>IA</strong> y automatización.''',
- '''                    <strong>Full-stack</strong> developer with 5 years of experience in <strong>Angular</strong>
+ '''                    <strong>Full-stack</strong> developer with 5 years of experience in <strong>React</strong>, <strong>Angular</strong>
                     and <strong>Spring Boot</strong>: large-scale migrations, reusable libraries and
                     microservices. I build <strong>native iOS apps (Swift/SwiftUI)</strong> published on the
                     <strong>App Store</strong>, with a growing focus on <strong>AI</strong>-assisted development and automation.'''),
@@ -284,7 +284,9 @@ T = [
 # --- Experiencia ---
 ('<div class="section-tag">// Trayectoria profesional</div>', '<div class="section-tag">// Career</div>'),
 ('<h2 class="section-title">Experiencia Laboral</h2>', '<h2 class="section-title">Work Experience</h2>'),
-('<div class="timeline-date">Mayo 2023 - Presente</div>', '<div class="timeline-date">May 2023 - Present</div>'),
+('<div class="timeline-date">Julio 2026 - Presente</div>', '<div class="timeline-date">July 2026 - Present</div>'),
+('<li>Desarrollo frontend con React</li>', '<li>Frontend development with React</li>'),
+('<div class="timeline-date">Mayo 2023 - Junio 2026</div>', '<div class="timeline-date">May 2023 - June 2026</div>'),
 ('<li>Migración de Angular v9 a v16 con creación de librerías propias reutilizables</li>', '<li>Migration from Angular v9 to v16, building reusable in-house libraries</li>'),
 ('<li>Microservicios en Spring Boot para gestión de parcelas de puertos</li>', '<li>Spring Boot microservices for managing port plots</li>'),
 ('<li>Implementación de arquitectura modular y escalable</li>', '<li>A modular, scalable architecture</li>'),
@@ -343,7 +345,7 @@ if missing:
 visible = re.sub(r'<script[\s\S]*?</script>|<style[\s\S]*?</style>|<!--[\s\S]*?-->', '', s)
 visible = re.sub(r'<[^>]+>', '\n', visible)
 spanish = re.compile(r'\b(?:de la|del|los|las|para|con|una|tus|sin|también|qué|año|años|más|desde|según|está|cómo)\b|[ñ¿¡]', re.I)
-allowed = {'Daniel Benito Díaz', 'Brahma Sant Pere Pescador', 'iFP Grupo Planeta', 'Naviera Armas', 'Español'}
+allowed = {'Daniel Benito Díaz', 'Brahma Sant Pere Pescador', 'iFP Grupo Planeta', 'Naviera Armas', 'Baleària', 'Español'}
 leftovers = [l.strip() for l in visible.split('\n') if l.strip() and spanish.search(l) and l.strip() not in allowed]
 if leftovers:
     sys.exit('Quedan textos en español en en/index.html:\n  ' + '\n  '.join(leftovers))
