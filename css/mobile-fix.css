@@ -70,7 +70,7 @@
         border: 3px solid var(--accent-cyan) !important;
         border-radius: 50% !important;
         object-fit: cover !important;
-        box-shadow: 0 0 20px rgba(0, 212, 255, 0.4) !important;
+        box-shadow: 0 0 20px rgba(255, 122, 26, 0.4) !important;
     }
 
     .hero-content {

@@ -141,7 +141,7 @@ class HeroEffects {
             position: absolute;
             width: ${size}px;
             height: ${size}px;
-            background: linear-gradient(135deg, #00f5d4, #9b5de5);
+            background: linear-gradient(135deg, #ff7a1a, #7b93d6);
             border-radius: 50%;
             left: ${Math.random() * 100}%;
             top: ${Math.random() * 100}%;

@@ -1,22 +1,23 @@
 :root {
-    /* Colors - Logo Theme (Moto) */
-    --bg-primary: #0a0e1a;
-    --bg-secondary: #0f1420;
-    --bg-card: #151b2b;
-    --accent-cyan: #00d4ff;
-    --accent-orange: #ff6b4a;
+    /* Colores del logo {dv}: azul noche, naranja, blanco y el azul de las líneas de la moto.
+       Los nombres --accent-cyan/blue/purple/pink son históricos: hoy son naranja y azul. */
+    --bg-primary: #0f172a;
+    --bg-secondary: #0b1222;
+    --bg-card: #17213a;
+    --accent-cyan: #ff7a1a;
+    --accent-orange: #ffb366;
     --accent-red: #ff4d4d;
-    --accent-blue: #4a9eff;
-    --accent-purple: #9b5de5;
-    --accent-pink: #f15bb5;
+    --accent-blue: #7b93d6;
+    --accent-purple: #7b93d6;
+    --accent-pink: #ffb366;
     --accent-green: #00C853;
-    --text-primary: #ffffff;
-    --text-secondary: #8a95b0;
+    --text-primary: #f4f4f2;
+    --text-secondary: #94a3b8;
 
     /* Gradients - Logo Theme */
-    --gradient-1: linear-gradient(135deg, #00d4ff 0%, #4a9eff 50%, #ff6b4a 100%);
-    --gradient-2: linear-gradient(135deg, #ff6b4a 0%, #ff4d4d 100%);
-    --gradient-3: linear-gradient(135deg, #00d4ff 0%, #4a9eff 100%);
+    --gradient-1: linear-gradient(135deg, #ff7a1a 0%, #ffb366 60%, #f4f4f2 100%);
+    --gradient-2: linear-gradient(135deg, #ff7a1a 0%, #e8590c 100%);
+    --gradient-3: linear-gradient(135deg, #7b93d6 0%, #455b93 100%);
 
     /* Fonts */
     --font-main: 'Outfit Variable', 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -45,8 +46,8 @@
     --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.2);
     --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.3);
     --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.4);
-    --shadow-glow-cyan: 0 0 20px rgba(0, 212, 255, 0.4);
-    --shadow-glow-orange: 0 0 20px rgba(255, 107, 74, 0.4);
+    --shadow-glow-cyan: 0 0 20px rgba(255, 122, 26, 0.4);
+    --shadow-glow-orange: 0 0 20px rgba(255, 179, 102, 0.4);
 
     /* Transitions */
     --transition-fast: 0.15s ease;

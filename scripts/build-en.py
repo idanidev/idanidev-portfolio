@@ -48,7 +48,7 @@ T = [
  '<li><a href="/" hreflang="es" lang="es" class="nav-lang" aria-label="Versión en español">ES</a></li>'),
 
 # --- Hero ---
-('alt="Logotipo de iDaniDev"', 'alt="iDaniDev logo"'),
+('alt="Logotipo {dv} de dvni.dev"', 'alt="The {dv} logo of dvni.dev"'),
 ('Disponible para nuevos proyectos', 'Open to new projects'),
 ('Hola, soy<br>', "Hi, I'm<br>"),
 ('''                    Desarrollador <strong>full-stack</strong> con 5 años de experiencia en <strong>Angular</strong>
@@ -208,6 +208,7 @@ T = [
 ('<p>&copy; 2026 Daniel Benito Díaz · dvni.dev</p>', '<p>&copy; 2026 Daniel Benito Díaz · dvni.dev</p>'),
 ('<span>Desliza</span>', '<span>Scroll</span>'),
 ('alt="Icono de RepoMind"', 'alt="RepoMind icon"'),
+('alt="Icono de FOCVS"', 'alt="FOCVS icon"'),
 ('<div class="project-badge badge-new">Nuevo</div>', '<div class="project-badge badge-new">New</div>'),
 ('<div class="project-type">iOS App Nativa</div>', '<div class="project-type">Native iOS app</div>'),
 ('''<p>App iOS que conecta con GitHub para obtener tus proyectos y te permite gestionar tareas por voz y
