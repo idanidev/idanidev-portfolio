@@ -12,26 +12,26 @@ const fontsCss = `
 
 const portfolio = (l) => `<!doctype html><html><head><meta charset="utf-8"><style>${fontsCss}
 body{font-family:Outfit;color:#fff;background:
- radial-gradient(circle at 92% 8%,rgba(74,158,255,.35),transparent 40%),
- radial-gradient(circle at 4% 96%,rgba(255,107,74,.28),transparent 38%),
- radial-gradient(circle at 60% 110%,rgba(0,212,255,.18),transparent 40%),#0a0e1a;position:relative}
-.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,212,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,.05) 1px,transparent 1px);background-size:60px 60px}
-.logo{position:absolute;top:56px;left:80px;font:700 26px 'Space Mono';background:linear-gradient(135deg,#00d4ff,#4a9eff 50%,#ff6b4a);-webkit-background-clip:text;color:transparent}
-.dom{position:absolute;top:58px;right:80px;font:400 24px 'Space Mono';color:#8a95b0}
+ radial-gradient(circle at 92% 8%,rgba(123, 147, 214,.35),transparent 40%),
+ radial-gradient(circle at 4% 96%,rgba(255, 179, 102,.28),transparent 38%),
+ radial-gradient(circle at 60% 110%,rgba(255, 122, 26,.18),transparent 40%),#0f172a;position:relative}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255, 122, 26,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255, 122, 26,.05) 1px,transparent 1px);background-size:60px 60px}
+.logo{position:absolute;top:48px;left:80px;font:800 40px Outfit;color:#f4f4f2;letter-spacing:-1px}.logo b{color:#ff7a1a;font-weight:700}
+.dom{position:absolute;top:58px;right:80px;font:400 24px 'Space Mono';color:#94a3b8}
 .wrap{position:absolute;left:80px;right:80px;top:150px;display:flex;align-items:center;gap:56px}
-.av{width:250px;height:250px;border-radius:50%;border:5px solid #00d4ff;box-shadow:0 0 60px rgba(0,212,255,.45);object-fit:cover;flex-shrink:0}
+.av{width:250px;height:250px;border-radius:50%;border:5px solid #ff7a1a;box-shadow:0 0 60px rgba(255, 122, 26,.45);object-fit:cover;flex-shrink:0}
 h1{font-size:76px;font-weight:800;letter-spacing:-2.5px;line-height:1}
-.role{font-size:36px;font-weight:600;margin:14px 0 22px;background:linear-gradient(90deg,#00d4ff,#4a9eff 45%,#ff6b4a);-webkit-background-clip:text;color:transparent}
+.role{font-size:36px;font-weight:600;margin:14px 0 22px;background:linear-gradient(90deg,#ff7a1a,#ffb366 60%,#f4f4f2);-webkit-background-clip:text;color:transparent}
 .tags{display:flex;flex-wrap:wrap;gap:12px}
-.tags span{font:400 21px 'Space Mono';color:#cde9f5;padding:8px 16px;border:1px solid rgba(0,212,255,.3);background:rgba(0,212,255,.08);border-radius:10px}
-.apps{position:absolute;left:80px;right:80px;bottom:52px;display:flex;align-items:center;gap:18px;font-size:24px;color:#8a95b0}
+.tags span{font:400 21px 'Space Mono';color:#fde3cc;padding:8px 16px;border:1px solid rgba(255, 122, 26,.3);background:rgba(255, 122, 26,.08);border-radius:10px}
+.apps{position:absolute;left:80px;right:80px;bottom:52px;display:flex;align-items:center;gap:18px;font-size:24px;color:#94a3b8}
 .apps img{width:52px;height:52px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.5)}
 .apps b{color:#fff;font-weight:600}
 </style></head><body><div class="grid"></div>
-<div class="logo">&lt; iDaniDev /&gt;</div><div class="dom">dvni.dev</div>
+<div class="logo"><b>{</b>dv<b>}</b></div><div class="dom">dvni.dev</div>
 <div class="wrap"><img class="av" src="${SITE}/images/idanidev-avatar.webp">
 <div><h1>Daniel Benito Díaz</h1><div class="role">Full Stack &amp; iOS Developer</div>
-<div class="tags"><span>Angular</span><span>Spring Boot</span><span>Swift</span><span>SwiftUI</span><span>Supabase</span></div></div></div>
+<div class="tags"><span>React</span><span>TypeScript</span><span>Angular</span><span>Spring Boot</span><span>Swift</span><span>SwiftUI</span></div></div></div>
 <div class="apps"><img src="${SITE}/insync/icono.png"><img src="${SITE}/images/clarity-icon.webp"><img src="${SITE}/images/iturn-icon.webp"><img src="${SITE}/images/all1fit-logo.webp" style="filter:invert(1);background:#fff">
 <span><b>${l === 'es' ? '4 apps en el App Store' : '4 apps on the App Store'}</b> · ${l === 'es' ? '5 años de experiencia full-stack' : '5 years of full-stack experience'}</span></div>
 </body></html>`;

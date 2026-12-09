@@ -66,10 +66,10 @@ class Navigation {
 
     updateNavBackground(scrollY) {
         if (scrollY > 50) {
-            this.nav.style.background = 'rgba(10, 10, 15, 0.95)';
+            this.nav.style.background = 'rgba(15, 23, 42, 0.95)';
             this.nav.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.1)';
         } else {
-            this.nav.style.background = 'rgba(10, 10, 15, 0.8)';
+            this.nav.style.background = 'rgba(15, 23, 42, 0.8)';
             this.nav.style.boxShadow = 'none';
         }
     }

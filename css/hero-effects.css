@@ -17,11 +17,11 @@
 .hero .gradient {
     background: linear-gradient(
         90deg,
-        #00d4ff 0%,
-        #4a9eff 25%,
-        #ff6b4a 50%,
-        #4a9eff 75%,
-        #00d4ff 100%
+        #ff7a1a 0%,
+        #ffb366 25%,
+        #f4f4f2 50%,
+        #ffb366 75%,
+        #ff7a1a 100%
     );
     background-size: 200% 200%;
     -webkit-background-clip: text;
@@ -41,11 +41,11 @@
     height: 100%;
     background: linear-gradient(
         90deg,
-        #00d4ff 0%,
-        #4a9eff 25%,
-        #ff6b4a 50%,
-        #4a9eff 75%,
-        #00d4ff 100%
+        #ff7a1a 0%,
+        #ffb366 25%,
+        #f4f4f2 50%,
+        #ffb366 75%,
+        #ff7a1a 100%
     );
     background-size: 200% 200%;
     -webkit-background-clip: text;
@@ -124,7 +124,7 @@
 
 /* Glow effect on gradient text */
 .hero .gradient {
-    filter: drop-shadow(0 0 20px rgba(0, 212, 255, 0.4));
+    filter: drop-shadow(0 0 20px rgba(255, 122, 26, 0.3));
 }
 
 /* Responsive adjustments */

@@ -64,9 +64,9 @@ class OptimizedAnimations {
                 {
                   targets: avatar,
                   boxShadow: [
-                    "0 0 0px rgba(0, 212, 255, 0)",
-                    "0 0 30px rgba(0, 212, 255, 0.8)",
-                    "0 0 15px rgba(0, 212, 255, 0.4)",
+                    "0 0 0px rgba(255, 122, 26, 0)",
+                    "0 0 30px rgba(255, 122, 26, 0.8)",
+                    "0 0 15px rgba(255, 122, 26, 0.4)",
                   ],
                   duration: 800,
                   easing: "easeOutQuad",
@@ -78,9 +78,9 @@ class OptimizedAnimations {
             anime({
               targets: avatar,
               boxShadow: [
-                "0 0 15px rgba(0, 212, 255, 0.4)",
-                "0 0 25px rgba(255, 107, 74, 0.6)",
-                "0 0 15px rgba(0, 212, 255, 0.4)",
+                "0 0 15px rgba(255, 122, 26, 0.4)",
+                "0 0 25px rgba(255, 179, 102, 0.6)",
+                "0 0 15px rgba(255, 122, 26, 0.4)",
               ],
               duration: 3000,
               easing: "easeInOutSine",

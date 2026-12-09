@@ -3,7 +3,7 @@
 
 :root {
   --tinta: #12161f; --tinta-2: #4a5263; --tinta-3: #6b7385; --linea: #dde1e8;
-  --acento: #0a7ea4; --acento-2: #e25a3a; --fondo: #ffffff; --papel: #f3f5f8;
+  --acento: #c2570c; --acento-2: #33467a; /* naranja y azul del logo {dv}, oscurecidos para leerse en papel */ --fondo: #ffffff; --papel: #f3f5f8;
   --sans: 'Outfit Variable', 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --mono: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
@@ -28,7 +28,7 @@ a:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; border-
 
 .cabeza { display: flex; justify-content: space-between; align-items: flex-end; gap: 10mm; padding-bottom: 4mm; border-bottom: 2px solid var(--tinta); }
 h1 { font-size: 25pt; font-weight: 800; letter-spacing: -.03em; line-height: 1.05; }
-.rol { font-size: 12.5pt; font-weight: 600; margin-top: 1.5mm; background: linear-gradient(90deg, var(--acento), #3d6fd9 55%, var(--acento-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.rol { font-size: 12.5pt; font-weight: 600; margin-top: 1.5mm; background: linear-gradient(90deg, #ff7a1a, var(--acento) 45%, var(--acento-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .contacto { list-style: none; text-align: right; font: 8.4pt/1.6 var(--mono); color: var(--tinta-2); }
 .contacto a:hover { color: var(--acento); }
 

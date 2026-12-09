@@ -28,7 +28,7 @@
     border-radius: 50%;
     object-fit: cover;
     border: 4px solid var(--accent-cyan);
-    box-shadow: 0 0 40px rgba(0, 212, 255, 0.3);
+    box-shadow: 0 0 40px rgba(255, 122, 26, 0.3);
     display: block;
 }
 
@@ -41,8 +41,8 @@
     align-items: center;
     gap: 0.5rem;
     padding: 0.5rem 1rem;
-    background: rgba(0, 212, 255, 0.15);
-    border: 1px solid rgba(0, 212, 255, 0.3);
+    background: rgba(255, 122, 26, 0.15);
+    border: 1px solid rgba(255, 122, 26, 0.3);
     border-radius: var(--radius-full);
     font-family: var(--font-mono);
     font-size: 0.8rem;
@@ -168,8 +168,8 @@
     background: linear-gradient(
         to bottom,
         var(--accent-cyan),
-        var(--accent-purple),
-        var(--accent-pink)
+        var(--accent-blue),
+        transparent
     );
 }
 
@@ -201,7 +201,7 @@
 }
 
 .timeline-item:hover .timeline-content {
-    border-color: rgba(0, 245, 212, 0.3);
+    border-color: rgba(255, 122, 26, 0.3);
     transform: translateX(10px);
 }
 
@@ -266,7 +266,7 @@
 
 .contact-card-unified:hover {
     transform: translateY(-8px);
-    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 40px rgba(0, 212, 255, 0.2);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 40px rgba(255, 122, 26, 0.2);
 }
 
 .card-contact-list {
@@ -291,8 +291,8 @@
 }
 
 .card-contact-item:hover {
-    background: rgba(0, 212, 255, 0.08);
-    border-color: rgba(0, 212, 255, 0.3);
+    background: rgba(255, 122, 26, 0.08);
+    border-color: rgba(255, 122, 26, 0.3);
     color: var(--accent-cyan);
     transform: translateX(5px);
 }
@@ -311,7 +311,7 @@
     object-fit: cover;
     border: 3px solid var(--accent-cyan);
     margin-bottom: 1.5rem;
-    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+    box-shadow: 0 0 20px rgba(255, 122, 26, 0.3);
 }
 
 .card-name {
@@ -416,7 +416,7 @@ footer p {
 
 .cert-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(0, 212, 255, 0.25);
+    border-color: rgba(255, 122, 26, 0.25);
     background: rgba(255, 255, 255, 0.035);
 }
 
@@ -473,20 +473,20 @@ footer p {
     font-size: 0.85rem;
     color: var(--accent-cyan);
     text-decoration: none;
-    border: 1px solid rgba(0, 212, 255, 0.25);
+    border: 1px solid rgba(255, 122, 26, 0.25);
     padding: 0.4rem 0.75rem;
     border-radius: 8px;
     transition: background var(--transition-base), border-color var(--transition-base);
 }
 
 .cert-link:hover {
-    background: rgba(0, 212, 255, 0.08);
+    background: rgba(255, 122, 26, 0.08);
     border-color: var(--accent-cyan);
 }
 
 .cert-logo--edu {
-    background: linear-gradient(135deg, #00d4ff, #4a9eff);
-    color: #0a0e1a;
+    background: linear-gradient(135deg, #ff7a1a, #7b93d6);
+    color: #0f172a;
 }
 
 .languages-note {

@@ -48,7 +48,7 @@ T = [
  '<li><a href="/" hreflang="es" lang="es" class="nav-lang" aria-label="Versión en español">ES</a></li>'),
 
 # --- Hero ---
-('alt="Logotipo de iDaniDev"', 'alt="iDaniDev logo"'),
+('alt="Logotipo {dv} de dvni.dev"', 'alt="The {dv} logo of dvni.dev"'),
 ('Disponible para nuevos proyectos', 'Open to new projects'),
 ('Hola, soy<br>', "Hi, I'm<br>"),
 ('''                    Desarrollador <strong>full-stack</strong> con 5 años de experiencia en <strong>Angular</strong>
