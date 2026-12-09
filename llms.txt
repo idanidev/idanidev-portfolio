@@ -20,7 +20,7 @@ Web: https://dvni.dev/ · GitHub: https://github.com/idanidev · LinkedIn: https
 
 ## Experiencia
 
-- Baleària (2026 - hoy): Frontend Developer con React.
+- Baleària (2026 - hoy): Frontend Developer. Reescritura de una aplicación Angular 12 en React 18 + TypeScript como micro-frontend (Module Federation, Vite, zustand), componentes para la librería compartida de la empresa y tests con Vitest y Testing Library.
 - Naviera Armas (2023 - 2026): Full Stack Developer. Migración de Angular 9 a 16 con librerías propias y microservicios en Spring Boot.
 - Minsait (2022 - 2023): Full Stack Developer con Angular, PrimeNG, Spring Boot y Oracle.
 - NTT Data (2021 - 2022): Salesforce Developer (Vlocity, OmniStudio).
