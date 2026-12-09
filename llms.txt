@@ -1,6 +1,6 @@
 # Daniel Benito Díaz (idanidev)
 
-> Desarrollador full-stack en España con 5 años de experiencia en React, Angular y Spring Boot (migraciones a gran escala, librerías reutilizables, microservicios) y desarrollador iOS nativo (Swift, SwiftUI) con apps propias en el App Store. Trabaja con desarrollo asistido por IA y automatización con Python.
+> Desarrollador full-stack en España con 5 años de experiencia en Angular y Spring Boot (migraciones a gran escala, librerías reutilizables, microservicios), ahora frontend con React en Baleària, y desarrollador iOS nativo (Swift, SwiftUI) con apps propias en el App Store. Trabaja con desarrollo asistido por IA y automatización con Python.
 
 Web: https://dvni.dev/ · GitHub: https://github.com/idanidev · LinkedIn: https://www.linkedin.com/in/iDanielBenito · Contacto: idanibenito2@gmail.com
 

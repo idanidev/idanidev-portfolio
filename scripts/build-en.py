@@ -51,13 +51,13 @@ T = [
 ('alt="Logotipo de iDaniDev"', 'alt="iDaniDev logo"'),
 ('Disponible para nuevos proyectos', 'Open to new projects'),
 ('Hola, soy<br>', "Hi, I'm<br>"),
-('''                    Desarrollador <strong>full-stack</strong> con 5 años de experiencia en <strong>React</strong>, <strong>Angular</strong>
+('''                    Desarrollador <strong>full-stack</strong> con 5 años de experiencia en <strong>Angular</strong>
                     y <strong>Spring Boot</strong>: migraciones a gran escala, librerías reutilizables y
-                    microservicios. Desarrollo <strong>iOS nativo (Swift/SwiftUI)</strong> con apps publicadas en el
+                    microservicios, y ahora frontend con <strong>React</strong>. Desarrollo <strong>iOS nativo (Swift/SwiftUI)</strong> con apps publicadas en el
                     <strong>App Store</strong> y foco creciente en desarrollo asistido por <strong>IA</strong> y automatización.''',
- '''                    <strong>Full-stack</strong> developer with 5 years of experience in <strong>React</strong>, <strong>Angular</strong>
+ '''                    <strong>Full-stack</strong> developer with 5 years of experience in <strong>Angular</strong>
                     and <strong>Spring Boot</strong>: large-scale migrations, reusable libraries and
-                    microservices. I build <strong>native iOS apps (Swift/SwiftUI)</strong> published on the
+                    microservices, and now frontend with <strong>React</strong>. I build <strong>native iOS apps (Swift/SwiftUI)</strong> published on the
                     <strong>App Store</strong>, with a growing focus on <strong>AI</strong>-assisted development and automation.'''),
 ('<span>Ver Proyectos</span>', '<span>See projects</span>'),
 ('<span>Contactar</span>', '<span>Get in touch</span>'),
@@ -216,7 +216,6 @@ T = [
 ('<li><a href="/insync/turnos-policia-guardia-civil.html">Cuadrante de turnos de policía y Guardia Civil</a></li>', '<li><a href="/insync/turnos-policia-guardia-civil.html" hreflang="es">Shift rota for police and the Civil Guard</a></li>'),
 ('<a href="/insync/soporte.html">Soporte</a>\n                <a href="/insync/en/" hreflang="en" lang="en">English</a>',
  '<a href="/insync/en/support.html">Support</a>\n                <a href="/insync/" hreflang="es" lang="es">Español</a>'),
-('<use href="#icon-github"/></svg> Código\n', '<use href="#icon-github"/></svg> Source code\n'),
 
 # --- Proyectos ---
 ('<!-- Projects Section -->', '<!-- Projects Section -->'),
