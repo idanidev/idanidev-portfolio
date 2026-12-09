@@ -13,6 +13,11 @@ Web: https://dvni.dev/ · GitHub: https://github.com/idanidev · LinkedIn: https
 - [Clarity](https://apps.apple.com/us/app/clarity-control-de-gastos/id6762994393): control de gastos personales para iPhone, con entrada por voz y asistente de IA. [Soporte](https://dvni.dev/clarity/soporte.html).
 - [iTurn](https://apps.apple.com/us/app/iturn/id6766271007): importa el calendario laboral desde un PDF al iPhone; sin cuentas ni servidores. [Soporte](https://dvni.dev/iturn/soporte.html).
 
+## Pruebas técnicas
+
+- [Tienda de móviles en React](https://github.com/idanidev/pruebatecnica-frontend-itx): SPA con React 19, TypeScript y Vite; búsqueda en tiempo real, caché de cliente de una hora y 71 tests con Vitest y Testing Library.
+- [API de productos similares](https://github.com/idanidev/pruebatecnica-backend-itx): Spring Boot 3.5 con WebFlux, caché que agrupa peticiones, timeouts y circuit breaker con Resilience4j, arquitectura hexagonal y 24 tests con WireMock.
+
 ## Experiencia
 
 - Baleària (2026 - hoy): Frontend Developer con React.
